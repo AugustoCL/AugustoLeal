@@ -8,21 +8,21 @@
     <language>en</language>
     <lastBuildDate>Thu, 29 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://augustocl.github.io/AugustoLeal/tags/shiny/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Analisando um Portfólio de Ações [R] [Shiny]</title>
+      <title>Analyzing a Stock Portfolio [R] [Shiny]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-portf-acoes/</link>
       <pubDate>Thu, 29 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-portf-acoes/</guid>
-      <description>Esse projeto é um dashboard interativo onde é possível analisar um portfólio de até 5 ativos, a partir de 4 visões (retorno, desvio padrão, assimetria e curtose).</description>
+      <description>This project is an interactive dashboard where you can analyze a portfolio of up to 5 assets, from 4 viewpoints (return, standard deviation, skewness, and kurtosis).</description>
     </item>
     
     <item>
-      <title>Monitor do IPCA [R]</title>
+      <title>IPCA Monitor [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-28-monitor-ipca/</link>
       <pubDate>Wed, 28 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-28-monitor-ipca/</guid>
-      <description>Este projeto gera um dashboard interativo que monitora o Índice de Preços ao Consumidor Amplo (IPCA) com dados alimentados diretamente do IBGE através da API SIDRA.</description>
+      <description>This project generates an interactive dashboard that monitors the Broad Consumer Price Index (IPCA) with data fed directly from IBGE through the SIDRA API.</description>
     </item>
     
   </channel>

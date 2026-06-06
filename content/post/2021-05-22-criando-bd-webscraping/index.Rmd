@@ -1,11 +1,11 @@
 ---
-title: Criando Base de Dados via Webscraping da ANBIMA [R]
+title: Creating a Database via Webscraping from ANBIMA [R]
 author: 'AugustoCL'
 date: '2021-05-22'
 slug: []
 categories: ["R"]
-tags: ["webscraping", "csv", "agendamento", "ETTJ", "juros", "ggplot2"]
-description: 'Criando uma base de dados via webscraping automatizado da ETTJ da ANBIMA.'
+tags: ["webscraping", "csv", "scheduling", "ETTJ", "yield curve", "ggplot2"]
+description: 'Creating a database via automated webscraping of ANBIMA ETTJ.'
 css: "style.css"
 output:
   blogdown::html_page:
@@ -21,55 +21,55 @@ devtools::source_gist("52d1a2ec54a7a74ed99de2a800848924",
                       filename = 'render_toc.R')
 ```
 
-Neste post vou ensinar como criar um script de webscraping com R e como automatizar a execução deste script com o __`task scheduler`__ do Windows. Com isso, teremos um arquivo __`.csv`__ que recebe novos dados a cada execução semanal.
+In this post, I will teach how to create a webscraping script with R and how to automate its execution using Windows __`task scheduler`__. This way, we will have a __`.csv`__ file that receives new data at each weekly execution.
 
-__ÍNDICE__
+__TABLE OF CONTENTS__
 
 ```{r echo=FALSE}
 render_toc("index.Rmd",toc_header_name = NULL)
 ```
 
 
-## 1 - Por que capturar estes dados?
-A ANBIMA disponibiliza nesta [página](https://www.anbima.com.br/informacoes/est-termo/) a estimação diária da estrutura a termo das taxas de juros (ETTJ), porém o site só permite o acesso a dados dos **últimos 5 dias úteis**.
+## 1 - Why capture this data?
+ANBIMA makes the daily estimation of the term structure of interest rates (ETTJ) available on this [page](https://www.anbima.com.br/informacoes/est-termo/), but the site only allows access to data from the **last 5 business days**.
 
 ![](site_anbima.png)
-Então como nem todos possuem um terminal [Bloomberg](https://www.bloomberg.com.br/) para ter acesso a estes dados diários, eu resolvi criar uma base própria usando um script que é executado semanalmente.  
+Since not everyone has a [Bloomberg](https://www.bloomberg.com.br/) terminal to access this daily data, I decided to create my own database using a script that runs weekly.
 
-## 2 - O que são e para que servem estes dados?
-A estimação diária da Estrutura a Termo das Taxas de Juros (ETTJ) é feita com os parâmetros da curva de juros disponibilizada na ANBIMA. Com estes dados (parâmetros do modelo) é possível gerar diferentes curvas de juros para as minhas análises de cenário de renda fixa. Abaixo há um exemplo de análise comparativa das curvas de juros entre dois períodos.
+## 2 - What is this data and what is it used for?
+The daily estimation of the Term Structure of Interest Rates (ETTJ) is done using the yield curve parameters made available by ANBIMA. With this data (model parameters), it is possible to generate different yield curves for my fixed income scenario analyses. Below is an example of a comparative analysis of yield curves between two periods.
 
 ![](ipca_pre_grafico.png)
 
-> No próximo post irei ensinar como criei uma função que gera esse gráfico comparativo a partir do input de duas datas. Por agora, tenho um post no site com um __gif__ que demonstra o comportamento o histórico dessas curvas de juros que pode ser visto [aqui](../2021-04-30-curva-juros/). Os códigos completos para você reproduzir também estão disponíveis no github.
+> In the next post, I will teach how I created a function that generates this comparative chart from the input of two dates. For now, I have a post on the site with a __gif__ that demonstrates the historical behavior of these yield curves, which can be seen [here](../2021-04-30-curva-juros/). The complete code for you to reproduce is also available on github.
 
-O site permite baixar os dados em diferentes formatos e nesse caso irei utilizar o formato __`.csv`__. Quando abrimos o arquivo no Sublime Text, observamos a seguinte estrutura na imagem abaixo, com destaque nos parâmetros que serão coletados. 
+The site allows downloading data in different formats, and in this case, I will use the __`.csv`__ format. When we open the file in Sublime Text, we observe the following structure in the image below, highlighting the parameters that will be collected.
 ![](csv_anbima.png)
 
-## 3 - Criando o script R
+## 3 - Creating the R Script
 
-### 3.1 - Extração dos parâmetros pelo site da ANBIMA
-Investigando o funcionamento do site quando fazemos o download, verifica-se, através da ferramenta de desenvolvedor do navegador, uma requisição POST que retorna os dados no formato solicitado. Abaixo há uma imagem destacando os pontos de identificação da requisição na aba de redes.
+### 3.1 - Extracting parameters from the ANBIMA website
+Investigating how the site works when we download data, we can identify, through the browser's developer tools, a POST request that returns the data in the requested format. Below is an image highlighting the request identification points in the network tab.
 
 ![](identifcando_requisicao.png)
 
-Quando aprofundamos na requisição, encontramos os dados que precisam ser inputados para a requisição POST retornar o que desejamos. Com eles iremos automatizar a requisição via script.
+When we dig into the request, we find the data that needs to be input for the POST request to return what we want. With this information, we will automate the request via script.
 
 ![](dados_formulario_req.png)
 
-### 3.2 - Reproduzindo a requisição via script R
+### 3.2 - Reproducing the request via R script
 
-Agora iremos executar o passo a passo da requisição e limpeza dos dados. Em seguida, encapsularei tudo em uma função para poder iterar este processo nos 5 dias úteis disponíveis usando o pacote __`purrr`__.
+Now we will go through the request and data cleaning step by step. Then, I will encapsulate everything into a function to iterate this process over the 5 available business days using the __`purrr`__ package.
 
-Com o pacote __`httr`__ é possível reproduzir a requisição post passando:
+With the __`httr`__ package, it is possible to reproduce the POST request by passing:
 
-* A url em texto no argumento __`url`__.
-* Um objeto __`list`__ no argumento __`body`__ com todos os dados da requisição que vimos anteriormente.
-* A string "form" para o argumento __`encode`__ para identificar que a requisição tem a estrutura de formulário.
+* The URL as text in the __`url`__ argument.
+* A __`list`__ object in the __`body`__ argument with all the request data we saw earlier.
+* The string "form" for the __`encode`__ argument to identify that the request has a form structure.
 ```{r echo=TRUE, message=FALSE, warning=FALSE}
 url <- "https://www.anbima.com.br/informacoes/est-termo/CZ-down.asp"
 
-dt = "21/05/2021"
+dt = "05/06/2026"
 
 r <- httr::POST(url = url,
                 body = list(Idioma = "PT",
@@ -80,15 +80,15 @@ r
 ```
 
 
-### 3.3 - Faxinando o dado 
-Como a requisição possui status __`200`__, sabemos que foi bem sucedida. Agora podemos conferir o conteúdo com a função __`content()`__. Com o argumento __`as`__ a função permite interpretar o resultado como texto puro 'text' ou binário 'raw'. Com os teste que fiz, o mais indicado é ler o output como binário e então converter o binário em texto usando a função __`RawToChar()`__.
+### 3.3 - Cleaning the data
+Since the request has status __`200`__, we know it was successful. Now we can check the content with the __`content()`__ function. With the __`as`__ argument, the function allows interpreting the result as plain text ('text') or binary ('raw'). From my tests, the best approach is to read the output as binary and then convert it to text using the __`rawToChar()`__ function.
 ```{r}
-texto_puro <- rawToChar(content(r, as = "raw"))
+texto_puro <- iconv(rawToChar(httr::content(r, as = "raw")) , to = "UTF-8", sub = "")
 ```
 
-Com isso, podemos passar o texto puro para a função __`read_csv2()`__ que irá gerar o dataframe com os dados desejados. Como o texto já está configurado com notaçao científica, a função já entende que os dados são numéricos e interpreta eles corretamente.
+With this, we can pass the plain text to the __`read_csv2()`__ function, which will generate the dataframe with the desired data. Since the text is already configured with scientific notation, the function understands that the data is numeric and interprets it correctly.
 
-Mas antes de passar na função, lembrem-se da imagem do arquivo .csv no sublime text, com ela vemos que é necessário lermos somente as 3 primeiras linhas do texto (1 cabeçalho + 2 observações). Então passaremos essa condição no argumento __`n_max`__, iremos ajustar o nome das colunas e adicionar uma columa com a data. Tudo em uma sequência de pipe.
+But before passing it to the function, remember the image of the .csv file in Sublime Text — we can see that we only need to read the first 3 lines of text (1 header + 2 observations). So we will pass this condition in the __`n_max`__ argument, adjust the column names, and add a date column. All in a pipe sequence.
 
 ```{r message=FALSE, warning=FALSE}
 dados <- 
@@ -99,9 +99,9 @@ dados <-
 glimpse(dados)
 ```
 
-### 3.4 - Encapsulando em uma função
+### 3.4 - Encapsulating in a function
 
-Agora podemos criar uma função que recebe a data e retorna o nosso datafame desejado. Nesse caso precisamos generalizar o argumento de data no nosso código usando a função __`format(dt, "%d/%m/%Y")`__ no argumento da requisição POST e a função __`mutate(data = dt)`__ na coluna de data que adicionamos no dataframe. A função final fica dessa forma: 
+Now we can create a function that receives the date and returns our desired dataframe. In this case, we need to generalize the date argument in our code using the __`format(dt, "%d/%m/%Y")`__ function in the POST request argument and the __`mutate(data = dt)`__ function in the date column we added to the dataframe. The final function looks like this:
 ```{r echo=TRUE, message=FALSE, warning=FALSE}
 get_ettj_param <- function(dt){
     
@@ -113,7 +113,7 @@ get_ettj_param <- function(dt){
                                 saida = "csv"),
                     encode = "form")
     
-    texto_puro <- rawToChar(content(r,as = "raw"))
+    texto_puro <- iconv(rawToChar(httr::content(r, as = "raw")), to = "UTF-8", sub = "")
     
     dados <- 
         read_csv2(texto_puro, n_max = 2) %>% 
@@ -124,25 +124,22 @@ get_ettj_param <- function(dt){
 }
 ```
 
-### 3.5 - Obtendo o vetor de dias úteis com o __`bizdays`__
-Para iterar as datas precisamos criar um vetor com os últimos 5 dias úteis. Felizmente o pacote __`bizdays`__ nos permite selecionar os últimos 5 dias úteis independente do dia que você executar o script e considerando o calendário oficial da ANBIMA. É um pacote excelente.
+### 3.5 - Getting the business day vector with __`bizdays`__
+To iterate over dates, we need to create a vector with the last 5 business days. Fortunately, the __`bizdays`__ package allows us to select the last 5 business days regardless of when you run the script, considering the official ANBIMA calendar. It is an excellent package.
 
 ```{r}
 # load the working days by calendar of anbima
-data(holidaysANBIMA, 
-     package = 'bizdays')
-cal <- create.calendar(holidaysANBIMA, 
-                       weekdays=c('saturday', 'sunday'),
-                       name='ANBIMA')
+cal <- calendars()[["Brazil/ANBIMA"]]
+
 d2 = Sys.Date()
 d1 = add.bizdays(d2, -6, cal = cal)
 data_seq <- bizseq(d1, d2, cal)
 data_seq
 ```
-Primeiro carregamos o calendário da ANBIMA, já disponível no pacote, na variável __`cal`__. Depois obtemos o dia atual com a função __`Sys.Date()`__ e o sexto dia útil passado com a função __`add.bizdays(., -6)`__  e por fim criamos o vetor dos últimos 5 dias úteis com a função __`bizseq()`__. 
+First, we load the ANBIMA calendar, already available in the package, into the __`cal`__ variable. Then we get the current date with the __`Sys.Date()`__ function and the sixth business day back with the __`add.bizdays(., -6)`__ function, and finally create the vector of the last 5 business days with the __`bizseq()`__ function.
 
-### 3.6 - Iterando a função em múltiplas datas com o __`purrr`__
-O __`purrr`__ permite adotarmos o paradigma de programação funcional permitindo que eliminemos for loops do nosso código utilizando funções como o __`map()`__. Além disso ele possui variações como o __`map_dfr()`__ que além de iterar o vetor de input na função desejada, ele já executa o empilhamento dos dados, retornando um data frame completo.
+### 3.6 - Iterating the function over multiple dates with __`purrr`__
+__`purrr`__ allows us to adopt the functional programming paradigm, eliminating for loops from our code by using functions like __`map()`__. It also has variations like __`map_dfr()`__ which, in addition to iterating the input vector over the desired function, also stacks the data, returning a complete data frame.
 ```{r message=FALSE, warning=FALSE}
 deal_error <- 
     purrr::possibly(get_ettj_param, 
@@ -153,10 +150,10 @@ result <-
 
 glimpse(result)
 ```
-Nesse caso eu também utilizo o __`possibily()`__ para lidar com possíveis erros em alguma iteração do map. Com ela, caso ocorra um erro em uma iteração, ele irá inputar __`NA`__ nos dados que falharam e continuará a execuçao do próximo item, sem quebrar a iteração no meio.
+In this case, I also use __`possibly()`__ to handle potential errors in any iteration of the map. With it, if an error occurs in one iteration, it will input __`NA`__ for the failed data and continue executing the next item without breaking the iteration.
 
-### 3.7 - Salvando os dados em um __`.csv`__
-Para finalizar o script, precisamos criar uma condição que verifica se o arquivo .csv já existe. Caso exista, ele irá adicionar os novos dados ao arquivo, caso contrário, irá criar um novo arquivo com os dados capturados.
+### 3.7 - Saving the data to a __`.csv`__
+To finalize the script, we need to create a condition that checks if the .csv file already exists. If it does, it will append the new data to the file; otherwise, it will create a new file with the captured data.
 ```{r echo=TRUE, results='hide'}
 name_db <- "hist_coef_pre_ipca.csv"
 
@@ -182,25 +179,22 @@ if (file.exists(name_db)){
 }
 ```
 
-## 4 - Agendando a execução do script
-Com o script pronto, podemos agendar a execução do scraper usando um arquivo __`.bat`__ que executa via linha de comando o script R.
+## 4 - Scheduling the script execution
+With the script ready, we can schedule the scraper execution using a __`.bat`__ file that runs the R script via command line.
 
-O arquivo .bat fica dessa forma
-```{bat}
-"C:\Program Files\R\R-4.0.2\bin\R.exe" CMD BATCH C:\Users\augus\Documents\dev_R\schedule_R\coef_curv_anbima_scheduler.R
-```
-Nele é passado o executável do R na string inicial, depois o comando __`CMD BATCH`__ chama a linha de comando que será executado o script R que vem logo em seguida.
+The .bat file looks like this __`"C:\Program Files\R\R-4.0.2\bin\R.exe" CMD BATCH C:\Users\augus\Documents\dev_R\schedule_R\coef_curv_anbima_scheduler.R`__
+In it, the R executable is passed in the initial string, then the __`CMD BATCH`__ command calls the command line that will execute the R script that follows.
 
-A partir desse simples código o __`TaskScheduler`__ do Windows irá agendar a execução do script e assim toda semana sua base irá receber os dados da semana anterior.
+With this simple code, Windows __`Task Scheduler`__ will schedule the script execution, and so every week your database will receive the previous week's data.
 
-Para não prolongar ainda mais este post, deixo aqui um [tutorial](https://www.softdownload.com.br/como-automatizar-execucao-de-programas.html) de como agendar tarefas com essa ferramenta. Basta seguir estes passos e selecionar o arquivo .bat como programa/script a ser executado.
+To avoid making this post even longer, here is a [tutorial](https://www.softdownload.com.br/como-automatizar-execucao-de-programas.html) on how to schedule tasks with this tool. Just follow these steps and select the .bat file as the program/script to be executed.
 
-> Para os usuários de Linux é possível usar o __`crontab`__ para fazer o mesmo agendamento. 
-> Essa estrutura permite executar scripts de diferentes linguagens. Por exemplo, caso queira agendar um script python, basta usar o caminho do executável do python e referenciar o script .py que deseja.
+> For Linux users, you can use __`crontab`__ to do the same scheduling.
+> This structure allows running scripts in different languages. For example, if you want to schedule a python script, just use the path to the python executable and reference the .py script you want.
 
-No meu caso, agendo o script para que seja executado toda segunda-feira para capturar. Então como eu criei o script em Julho/2020 eu tenho dados desde esse período no meu arquivo .csv.
+In my case, I schedule the script to run every Monday to capture the data. Since I created the script in July 2020, I have data from that period in my .csv file.
 
 <img src="base_de_dados_csv.png" width="500" height="500" />
 
-Por fim, o script R que utilizo se encontra no seguinte [gist](https://gist.github.com/AugustoCL/866b568efbebff538f198986fec22ef7) do github. 
-No próximo post irei detalhar o script R que executa o plot apresentado no início do artigo.
+Finally, the R script I use is available in this [gist](https://gist.github.com/AugustoCL/866b568efbebff538f198986fec22ef7) on github.
+In the next post, I will detail the R script that generates the plot shown at the beginning of the article.

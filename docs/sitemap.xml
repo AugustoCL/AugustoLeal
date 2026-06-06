@@ -77,9 +77,6 @@
     <loc>https://augustocl.github.io/AugustoLeal/tags/webscraping/</loc>
     <lastmod>2021-05-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://augustocl.github.io/AugustoLeal/tags/agendamento/</loc>
-    <lastmod>2021-05-22T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</loc>
     <lastmod>2021-05-22T00:00:00+00:00</lastmod>
   </url><url>
@@ -92,13 +89,16 @@
     <loc>https://augustocl.github.io/AugustoLeal/tags/ggplot2/</loc>
     <lastmod>2021-05-22T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://augustocl.github.io/AugustoLeal/tags/juros/</loc>
+    <loc>https://augustocl.github.io/AugustoLeal/tags/scheduling/</loc>
+    <lastmod>2021-05-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://augustocl.github.io/AugustoLeal/tags/yield-curve/</loc>
     <lastmod>2021-05-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://augustocl.github.io/AugustoLeal/tags/susep/</loc>
     <lastmod>2021-04-30T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://augustocl.github.io/AugustoLeal/tags/visualizacao/</loc>
+    <loc>https://augustocl.github.io/AugustoLeal/tags/visualization/</loc>
     <lastmod>2021-04-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</loc>
@@ -132,9 +132,6 @@
     <lastmod>2021-04-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</loc>
-    <lastmod>2021-04-25T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://augustocl.github.io/AugustoLeal/tags/finan%C3%A7as/</loc>
     <lastmod>2021-04-25T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://augustocl.github.io/AugustoLeal/tags/gif/</loc>

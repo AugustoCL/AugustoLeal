@@ -134,15 +134,6 @@
     </item>
     
     <item>
-      <title>agendamento</title>
-      <link>https://augustocl.github.io/AugustoLeal/tags/agendamento/</link>
-      <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://augustocl.github.io/AugustoLeal/tags/agendamento/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>csv</title>
       <link>https://augustocl.github.io/AugustoLeal/tags/csv/</link>
       <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
@@ -170,11 +161,20 @@
     </item>
     
     <item>
-      <title>juros</title>
-      <link>https://augustocl.github.io/AugustoLeal/tags/juros/</link>
+      <title>scheduling</title>
+      <link>https://augustocl.github.io/AugustoLeal/tags/scheduling/</link>
       <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
       
-      <guid>https://augustocl.github.io/AugustoLeal/tags/juros/</guid>
+      <guid>https://augustocl.github.io/AugustoLeal/tags/scheduling/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>yield curve</title>
+      <link>https://augustocl.github.io/AugustoLeal/tags/yield-curve/</link>
+      <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://augustocl.github.io/AugustoLeal/tags/yield-curve/</guid>
       <description></description>
     </item>
     
@@ -188,11 +188,11 @@
     </item>
     
     <item>
-      <title>visualizacao</title>
-      <link>https://augustocl.github.io/AugustoLeal/tags/visualizacao/</link>
+      <title>visualization</title>
+      <link>https://augustocl.github.io/AugustoLeal/tags/visualization/</link>
       <pubDate>Fri, 30 Apr 2021 00:00:00 +0000</pubDate>
       
-      <guid>https://augustocl.github.io/AugustoLeal/tags/visualizacao/</guid>
+      <guid>https://augustocl.github.io/AugustoLeal/tags/visualization/</guid>
       <description></description>
     </item>
     
@@ -256,15 +256,6 @@
       <pubDate>Wed, 28 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/tags/ibge/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>finanças</title>
-      <link>https://augustocl.github.io/AugustoLeal/tags/finan%C3%A7as/</link>
-      <pubDate>Sun, 25 Apr 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://augustocl.github.io/AugustoLeal/tags/finan%C3%A7as/</guid>
       <description></description>
     </item>
     

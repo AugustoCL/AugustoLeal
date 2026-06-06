@@ -8,21 +8,21 @@
     <language>en</language>
     <lastBuildDate>Sat, 22 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://augustocl.github.io/AugustoLeal/tags/ggplot2/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Criando Base de Dados via Webscraping da ANBIMA [R]</title>
+      <title>Creating a Database via Webscraping from ANBIMA [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</link>
       <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</guid>
-      <description>Neste post vou ensinar como criar um script de webscraping com R e como automatizar a execução deste script com o task scheduler do Windows.</description>
+      <description>In this post, I will teach how to create a webscraping script with R and how to automate its execution using Windows task scheduler.</description>
     </item>
     
     <item>
-      <title>Analisando Dados do Tesouro Direto [R]</title>
+      <title>Analyzing Tesouro Direto Data [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</link>
       <pubDate>Sun, 25 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</guid>
-      <description>O caso de hoje é uma análise de impacto do cenário pandêmico e político no mercado de renda fixa brasileiro utilizando os dados do sistema oficial do Tesouro Direto (TD).</description>
+      <description>Today’s case is an impact analysis of the pandemic and political scenario on the Brazilian fixed income market using data from the official Tesouro Direto (TD) system.</description>
     </item>
     
   </channel>

@@ -1,10 +1,10 @@
 ---
-title: 'Faxina de Dados + Webscraping [R]'
+title: 'Data Cleaning + Webscraping [R]'
 author: ''
 date: '2021-05-29'
 categories: ["R"]
-tags: ["webscraping", "faxina", "limpeza", "purrr"]
-description: 'Trabalho final realizado para a conclusão do curso "Faxina de Dados da Curso-R"'
+tags: ["webscraping", "cleaning", "purrr"]
+description: 'Final project for the completion of the "Data Cleaning" course from Curso-R'
 css: "style.css"
 output:
   blogdown::html_page:
@@ -78,59 +78,59 @@ clean_table <- function(tbl){
 ```
 
 
-Este post detalha o trabalho final realizado para a conclusão do curso [Faxina de Dados](https://curso-r.com/cursos/faxina/) da [Curso-R](https://curso-r.com/), onde foi solicitado que o trabalho tenha __no mínimo__:
+This post details the final project for the completion of the [Data Cleaning](https://curso-r.com/cursos/faxina/) course from [Curso-R](https://curso-r.com/), where the project required __at least__:
 
-* Leitura de uma base bruta que não esteja no formato _tidy_, em que cada variável é uma coluna e cada linha é uma observação.
-* Manipulação alguma coluna de texto.
-* Que seja salvo a base no formato _tidy_, na extensão _.rds_.
+* Reading a raw dataset that is not in _tidy_ format, where each variable is a column and each row is an observation.
+* Manipulating some text column.
+* Saving the dataset in _tidy_ format, as a _.rds_ file.
 
-> Caso queiram conferir o código final, sem precisar conferir todo o passo-a-passo abaixo, aqui está o [link](https://gist.github.com/AugustoCL/af32c55c15d0113f0451f3d79895c5ee) do script completo.
+> If you want to check the final code without going through the entire step-by-step below, here is the [link](https://gist.github.com/AugustoCL/af32c55c15d0113f0451f3d79895c5ee) to the complete script.
 
 
-__ÍNDICE__
+__TABLE OF CONTENTS__
 
 ```{r echo=FALSE}
 render_toc("index.Rmd",toc_header_name = NULL)
 ```
 
 
-## 1 - Resumo do Caso
-Como encontrei muitas bases públicas relativamente limpas, fui atrás de bases que necessitavam de uma boa limpeza e assim me animei para executar um webscraping para obter os dados sujos.
+## 1 - Case Summary
+Since I found many public datasets to be relatively clean, I looked for datasets that needed substantial cleaning and thus got excited to perform webscraping to obtain dirty data.
 
-> Eu aproveitei também para encapsular todo o processo em funções do `purrr`, trabalhando com as column-lists do universo Tidyverse. Isso permitiu tornar o código mais legível e reprodutível, além de diminuir as linhas de código ao evitar o uso de for-loops.
+> I also took the opportunity to encapsulate the entire process in `purrr` functions, working with list-columns from the Tidyverse universe. This made the code more readable and reproducible, while also reducing lines of code by avoiding for-loops.
 
-Então capturei os valores de consumo de energia em MWh dos 15 maiores munícipios consumidores de energia do estado de São Paulo, por ano, que estão disponíveis na seguinte [página](http://dadosenergeticos.energia.sp.gov.br/portalcev2/intranet/Eletricidade/index.html) da Secretaria de Infraestrutura e Meio Ambiente de SP.
+So I captured the energy consumption values in MWh of the 15 largest energy-consuming municipalities in the state of São Paulo, by year, available on the following [page](http://dadosenergeticos.energia.sp.gov.br/portalcev2/intranet/Eletricidade/index.html) of the São Paulo Department of Infrastructure and Environment.
 
 ![](imgs/00.png)
 
-No retângulo vermelho destacado na imagem há uma caixa de seleção do ano dessa tabela que possui informações de 2006 até 2019. Portanto a base completa possui cerca de 210 observações (14x15).
+In the red rectangle highlighted in the image, there is a year selection box for this table, which contains data from 2006 to 2019. Therefore, the complete dataset has about 210 observations (14x15).
 
-Esta base pode ser considerada _untidy_ pois temos várias colunas que representam a mesma informação do tipo de consumo. Então para transformarmos a base no formato _tidy_ é necessário que essas colunas sejam transformadas em uma única variável chamada "tipo_consumo".
+This dataset can be considered _untidy_ because we have several columns representing the same type of consumption information. So to transform the dataset into _tidy_ format, these columns need to be turned into a single variable called "consumption_type".
 
-### 1.1 - Base Suja Untidy
-A extração crua do webscraping gera a seguinte base suja com problemas de encoding.  
+### 1.1 - Dirty Untidy Dataset
+The raw webscraping extraction generates the following dirty dataset with encoding issues.
 
 ![](imgs/01.png)
 
-### 1.2 - Base Limpa Tidy 
-Após o webscraping, limpeza e tratamento dos dados, obtemos a seguinte base final no formato _tidy_ solicitado.
+### 1.2 - Clean Tidy Dataset
+After webscraping, cleaning, and data treatment, we obtain the following final dataset in the requested _tidy_ format.
 
 ![](imgs/02.png)
 
 
-## 2 - Executando o webscraping
+## 2 - Running the Webscraping
 
-### 2.1 - Identificando a requisição no site
-Quando abrimos a seção de rede da ferramenta de desenvolvedor do navegador e selecionamos um novo ano da tabela, é possível identificar a requisição POST que retorna o html da página que contém a tabela.
+### 2.1 - Identifying the request on the site
+When we open the network section of the browser's developer tools and select a new year in the table, we can identify the POST request that returns the HTML of the page containing the table.
 
 ![](imgs/03.png)
 
-Ao investigar essa requisição é possível extrair a url solicitada e os campos do formulário necessários.
+By investigating this request, we can extract the requested URL and the necessary form fields.
 
 ![](imgs/04.png)
 
-### 2.2 - Recriando a requisição via script (httr, rvest, stringr)
-Com as informações em mão, conseguimos reproduzir a mesma requisição via código da seguinte forma.
+### 2.2 - Recreating the request via script (httr, rvest, stringr)
+With the information in hand, we can reproduce the same request via code as follows.
 ```{r}
 aaaa <- 2019
 url <- "http://dadosenergeticos.energia.sp.gov.br/PortalCEv2/Municipios/Eletricidade/m_eletricidade.asp?ano={aaaa}"
@@ -139,12 +139,12 @@ req <- httr::POST(url = glue::glue(url),
                   encode = "form")
 ```
 
-O resultado é uma lista com várias informações da requisição, em que o conteúdo principal está no formato binário. Então usamos a fução `rawToChar()` para transformar o binário em texto obtendo assim todo o html da página.
+The result is a list with several pieces of request information, where the main content is in binary format. So we use the `rawToChar()` function to convert the binary data to text, thus obtaining the full page HTML.
 ```{r}
 raw_html <- rawToChar(req$content)
 ```
 
-Dentro do html existe a tag `<table>` que contém todos os dados que necessitamos, mas precisamos selecionar somente o texto desta tag para conseguirmos avançar com a leitura da tabela. Para isso apliquei uma expressão regex que seleciona todo o texto entre as tags `<table` e `</table>` na função `gsub()`. Em seguida, adicionei a string o termo `<table ` que não foi capturado pela função anterior. Desse modo, conseguimos obter uma string html que é reconhece uma tabela com a função `html_table()`
+Inside the HTML there is a `<table>` tag that contains all the data we need, but we need to select only the text of this tag to proceed with reading the table. For this, I applied a regex expression that selects all text between the `<table` and `</table>` tags in the `gsub()` function. Then, I prepended the string `<table ` which was not captured by the previous function. This way, we obtain an HTML string that is recognized as a table by the `html_table()` function.
 
 ```{r}
 text_inside_html_table <-
@@ -152,7 +152,7 @@ text_inside_html_table <-
   paste0("<table ", .)
 ```
 
-Em seguida apliquei as funções `read_html()` e `html_table()` do pacote `rvest`, extrai a tabela com o `pluck()` e converti em um dataframe, resultando na tabela suja apresentada na introdução do problema.
+Then I applied the `read_html()` and `html_table()` functions from the `rvest` package, extracted the table with `pluck()`, and converted it to a dataframe, resulting in the dirty table presented in the problem introduction.
 ```{r}
 dirty_tibble <- text_inside_html_table %>%
   rvest::read_html() %>%
@@ -164,8 +164,8 @@ dirty_tibble <- text_inside_html_table %>%
 glimpse(dirty_tibble)
 ```
 
-### 2.3 - Solucionando os encodings (stringr)
-Observando o texto html da variável `raw_html`, percebi que já havia esses problemas de encoding. Usei a função `guess_encoding()` e descobri que o encoding era o clássico UTF-8. Testei diferentes funções de conversões de encoding que encontrei na internet, mas nenhuma funcionou. Então como eram poucos casos, resolvi fazer a substituição na mão dos casos e eu adicionei essa limpeza no código da seguinte forma. 
+### 2.3 - Solving encoding issues (stringr)
+Looking at the HTML text of the `raw_html` variable, I noticed these encoding issues. I used the `guess_encoding()` function and found the encoding was the classic UTF-8. I tried different encoding conversion functions I found online, but none worked. Since there were only a few cases, I decided to do manual substitutions and added this cleaning to the code as follows.
 ```{r}
 raw_html <- rawToChar(req$content) %>% 
   str_replace_all(., "Ã\u008d", "Í") %>%
@@ -175,12 +175,12 @@ raw_html <- rawToChar(req$content) %>%
   str_replace_all(., "Ã§Ã£", "çã")
 ```
 
-## 3 - Limpando os dados (janitor, dplyr, tidyr, stringr)
-Até o momento temos a seguinte tabela suja e _untidy_.
+## 3 - Cleaning the Data (janitor, dplyr, tidyr, stringr)
+So far we have the following dirty and _untidy_ table.
 
 ![](imgs/05.png)
 
-Prosseguindo, retirei a primeira linha que possui informações repetidas e desnecessárias, transformei a segunda linha em nome de coluna e apliquei uma limpeza dos nomes com a função `clean_names()` do pacote `janitor`.
+Proceeding, I removed the first row which contains repeated and unnecessary information, turned the second row into column names, and applied name cleaning with the `clean_names()` function from the `janitor` package.
 ```{r}
 consumo_2019 <- scrapy_consumo_eletr_ano(2019)
 
@@ -192,7 +192,7 @@ consumo_2019 %>%
   glimpse()
 ```
 
-Como a variável `municipio` contém também informações do ranking e população, apliquei duas vezes a função `separate()` para transformar a variável em 3 colunas (ranking, municipio e populacao). Para isso, usei como separador as strings " - " e "População" conforme código abaixo. 
+Since the `municipio` variable also contains ranking and population information, I applied the `separate()` function twice to transform the variable into 3 columns (ranking, municipio, and populacao). For this, I used the strings " - " and "População" as separators, as shown in the code below.
 ```{r, eval=FALSE}
   ... %>% 
   separate(col = "municipios",
@@ -203,7 +203,7 @@ Como a variável `municipio` contém também informações do ranking e populaç
            into = c("ranking", "municipio")) %>%
 ```
 
-Após as separações, temos a seguinte base.
+After the separations, we have the following dataset.
 ```{r echo=FALSE}
 consumo_2019 %>% 
   slice(-1) %>% 
@@ -219,7 +219,7 @@ consumo_2019 %>%
   glimpse()
 ```
 
-Em seguida, retirei as quebras de linhas e espaços vazios com a função `srt_squish()` do pacote `stringr` que remove todas essas sujeiras tanto no início quanto no fim do texto. Depois retirei as vírgulas nas variáveis de valor e, por fim, converti essas variáveis em tipos numéricos.
+Next, I removed line breaks and extra spaces with the `str_squish()` function from the `stringr` package, which removes all such dirt from both the beginning and end of the text. Then I removed commas from the value variables and finally converted these variables to numeric types.
 
 ```{r, eval=FALSE}
 .... %>% 
@@ -232,8 +232,8 @@ Em seguida, retirei as quebras de linhas e espaços vazios com a função `srt_s
 ```
 
 
-## 4 - Aplicando as funções com múltiplas datas em um pipeline (tidyr + purrr)
-Aspirando permitir a visualização dos passos do trabalho em tabelas list-columns, separei a extração e limpeza dos dados em duas funções chamadas:
+## 4 - Applying Functions with Multiple Dates in a Pipeline (tidyr + purrr)
+Aiming to allow visualization of the work steps in list-column tables, I separated the data extraction and cleaning into two functions called:
 
 * scrapy_consumo_eletr_ano()
 * clean_table()
@@ -294,7 +294,7 @@ clean_table <- function(tbl){
 }
 ```
 
-Desse modo, foi possível executar as iterações com a função `map()` do `purrr` e salvar todos os resultados e passos intermediários em uma única tabela agregadora chamada `all_tbl`.
+This way, it was possible to run the iterations with the `map()` function from `purrr` and save all results and intermediate steps in a single aggregating table called `all_tbl`.
 
 ```{r, eval=FALSE}
 all_tbl <-
@@ -315,39 +315,39 @@ all_tbl <-
 ```
 
 
-> Caso não possua familiaridade com a estrutura de list-columns do tidyr, sugiro que confiram este capítulo do livro da curso-R neste [link](https://livro.curso-r.com/7-3-tidyr.html#list-columns).
+> If you are not familiar with tidyr's list-column structure, I suggest checking out this chapter from the Curso-R book at this [link](https://livro.curso-r.com/7-3-tidyr.html#list-columns).
 
-Eu poderia ter aplicado a função `pivot_longer()` na função de limpeza retornando a base já no formato _tidy_, porém como eu quero demonstrar as diferentes fases do tratamento, usando o `purrr`, eu preferi recriar uma função anônima dentro do map. Assim o leitor vivência diferentes abordagens da ferramenta.
+I could have applied the `pivot_longer()` function in the cleaning function, returning the dataset already in _tidy_ format. However, since I want to demonstrate the different phases of treatment using `purrr`, I preferred to recreate an anonymous function inside the map. This way the reader experiences different approaches to the tool.
 
-## 5.0 - Conferindo os resultados
+## 5.0 - Checking the Results
 
-O objeto `all_tbl` possui a seguinte estrutura com as tabelas no formato column-list. 
+The `all_tbl` object has the following structure with tables in column-list format.
 
 ![](imgs/all_tbl.png)
 
-para extrair cada uma das tabelas intermediárias e de resultado utilizei a função `unnest()` da seguinte forma.
+To extract each of the intermediate and result tables, I used the `unnest()` function as follows.
 
 ```{r, eval=FALSE}
-# dados brutos
+# raw data
 raw_tbl <-
   all_tbl %>%
   select(anos, raw_tbl) %>%
   unnest(raw_tbl)
 
-# dados limpos, mas não tidy
+# clean but not tidy data
 clean_but_not_tidy_tbl <-
   all_tbl %>%
   select(anos, clean_but_not_tidy_tbl) %>%
   unnest(clean_but_not_tidy_tbl)
 
-# dados limpos e tidy
+# clean and tidy data
 clean_and_tidy_tbl <-
   all_tbl %>%
   select(anos, clean_and_tidy_tbl) %>%
   unnest(clean_and_tidy_tbl)
 ```
 
-Dessa forma, conseguimos conferir as 3 fases do trabalho, com os dados brutos, os dados limpos mas untidy e os dados limpos e tidy.
+This way, we can check the 3 phases of the work: raw data, clean but untidy data, and clean and tidy data.
 
 ![](imgs/raw_tbl.png)
 
@@ -355,7 +355,7 @@ Dessa forma, conseguimos conferir as 3 fases do trabalho, com os dados brutos, o
 
 ![](imgs/clean_tidy.png)
 
-Por fim, salvei os resultados em `.rds`, conforme solicitado pela atividade.
+Finally, I saved the results in `.rds` format, as requested by the activity.
 ```{r, eval=FALSE}
 write_rds("clean_and_tidy_tbl", clean_and_tidy_tbl)
 ```

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>yield curve on AUGUSTO LEAL</title>
+    <link>https://augustocl.github.io/AugustoLeal/tags/yield-curve/</link>
+    <description>Recent content in yield curve on AUGUSTO LEAL</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 22 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://augustocl.github.io/AugustoLeal/tags/yield-curve/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Creating a Database via Webscraping from ANBIMA [R]</title>
+      <link>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</link>
+      <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</guid>
+      <description>In this post, I will teach how to create a webscraping script with R and how to automate its execution using Windows task scheduler.</description>
+    </item>
+    
+    <item>
+      <title>Analyzing Tesouro Direto Data [R]</title>
+      <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</link>
+      <pubDate>Sun, 25 Apr 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</guid>
+      <description>Today’s case is an impact analysis of the pandemic and political scenario on the Brazilian fixed income market using data from the official Tesouro Direto (TD) system.</description>
+    </item>
+    
+  </channel>
+</rss>

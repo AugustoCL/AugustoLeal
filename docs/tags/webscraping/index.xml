@@ -17,21 +17,21 @@
     </item>
     
     <item>
-      <title>Criando Base de Dados via Webscraping da ANBIMA [R]</title>
+      <title>Creating a Database via Webscraping from ANBIMA [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</link>
       <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</guid>
-      <description>Neste post vou ensinar como criar um script de webscraping com R e como automatizar a execução deste script com o task scheduler do Windows.</description>
+      <description>In this post, I will teach how to create a webscraping script with R and how to automate its execution using Windows task scheduler.</description>
     </item>
     
     <item>
-      <title>Webscraping e visualização animada da ETTJ [Python] e [R]</title>
+      <title>Webscraping and animated visualization of ETTJ [Python] and [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</link>
       <pubDate>Fri, 30 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</guid>
-      <description>Esse projeto utiliza o modelo de curvas de juros NelsonSiegelSvensson, que é utilizado pela SUSEP, ANBIMA e diversos Bancos Centrais pelo mundo, para a gerar:- O histórico das curvas de juros futuras pré, ipca, igpm e tr extraídas diretamente do site da SUSEP via Webscraping.</description>
+      <description>This project uses the NelsonSiegelSvensson yield curve model, which is used by SUSEP, ANBIMA, and several Central Banks worldwide, to generate:- The history of future yield curves pre, ipca, igpm, and tr extracted directly from the SUSEP website via Webscraping.</description>
     </item>
     
   </channel>

@@ -5,27 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="generator" content="Hugo 0.81.0" />
 
-  <title>Analisando Dados do Tesouro Direto [R] &middot; AUGUSTO LEAL</title>
+  <title>Analyzing Tesouro Direto Data [R] &middot; AUGUSTO LEAL</title>
 
-  <meta name="description" content="Extraí os dados da API do Tesouro Direto e gera uma visualização completa do cenário de stress provocado pela saída do Ministro da Justica Sergio Moro do governo" />
+  <meta name="description" content="Extracted data from the Tesouro Direto API and generated a complete visualization of the stress scenario caused by the departure of Minister of Justice Sergio Moro from the government" />
 
   
 
-<meta itemprop="name" content="Analisando Dados do Tesouro Direto [R]">
-<meta itemprop="description" content="Extraí os dados da API do Tesouro Direto e gera uma visualização completa do cenário de stress provocado pela saída do Ministro da Justica Sergio Moro do governo"><meta itemprop="datePublished" content="2021-04-25T00:00:00&#43;00:00" />
+<meta itemprop="name" content="Analyzing Tesouro Direto Data [R]">
+<meta itemprop="description" content="Extracted data from the Tesouro Direto API and generated a complete visualization of the stress scenario caused by the departure of Minister of Justice Sergio Moro from the government"><meta itemprop="datePublished" content="2021-04-25T00:00:00&#43;00:00" />
 <meta itemprop="dateModified" content="2021-04-25T00:00:00&#43;00:00" />
-<meta itemprop="wordCount" content="1649"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
-<meta itemprop="keywords" content="API,ggplot2,gif,finanças,ETTJ,juros," />
+<meta itemprop="wordCount" content="1596"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
+<meta itemprop="keywords" content="API,ggplot2,gif,finance,ETTJ,yield curve," />
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
 
-<meta name="twitter:title" content="Analisando Dados do Tesouro Direto [R]"/>
-<meta name="twitter:description" content="Extraí os dados da API do Tesouro Direto e gera uma visualização completa do cenário de stress provocado pela saída do Ministro da Justica Sergio Moro do governo"/>
+<meta name="twitter:title" content="Analyzing Tesouro Direto Data [R]"/>
+<meta name="twitter:description" content="Extracted data from the Tesouro Direto API and generated a complete visualization of the stress scenario caused by the departure of Minister of Justice Sergio Moro from the government"/>
 
 
-<meta property="og:title" content="Analisando Dados do Tesouro Direto [R]" />
-<meta property="og:description" content="Extraí os dados da API do Tesouro Direto e gera uma visualização completa do cenário de stress provocado pela saída do Ministro da Justica Sergio Moro do governo" />
+<meta property="og:title" content="Analyzing Tesouro Direto Data [R]" />
+<meta property="og:description" content="Extracted data from the Tesouro Direto API and generated a complete visualization of the stress scenario caused by the departure of Minister of Justice Sergio Moro from the government" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/" /><meta property="og:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/><meta property="article:section" content="post" />
 <meta property="article:published_time" content="2021-04-25T00:00:00&#43;00:00" />
@@ -69,7 +69,7 @@
       "@type": "WebPage",
       "@id": "https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/#webpage",
       "url": "https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/",
-      "name": "Analisando Dados do Tesouro Direto [R]",
+      "name": "Analyzing Tesouro Direto Data [R]",
       "isPartOf": {
         "@id": "https://augustocl.github.io/AugustoLeal/#website"
       },
@@ -78,7 +78,7 @@
       },
       "datePublished": "2021-04-25T00:00:00+00:00",
       "dateModified": "2021-04-25T00:00:00+00:00",
-      "description": "Extraí os dados da API do Tesouro Direto e gera uma visualização completa do cenário de stress provocado pela saída do Ministro da Justica Sergio Moro do governo",
+      "description": "Extracted data from the Tesouro Direto API and generated a complete visualization of the stress scenario caused by the departure of Minister of Justice Sergio Moro from the government",
       "inLanguage": "en",
       "potentialAction": [
         {
@@ -97,7 +97,7 @@
       "mainEntityOfPage": {
         "@id": "https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/#webpage"
       },
-      "headline": "Analisando Dados do Tesouro Direto [R]",
+      "headline": "Analyzing Tesouro Direto Data [R]",
       "datePublished": "2021-04-25T00:00:00+00:00",
       "dateModified": "2021-04-25T00:00:00+00:00",
       "publisher": {
@@ -107,9 +107,8 @@
         "API",
         "ggplot2",
         "gif",
-        "finanças",
-        "ETTJ",
-        "juros"
+        "Finance",
+        "ETTJ"
       ],
       "articleSection": [
         "R"
@@ -260,7 +259,7 @@
 
   <main class="content container">
   <div class="post">
-  <h1 class="title">Analisando Dados do Tesouro Direto [R]</h1>
+  <h1 class="title">Analyzing Tesouro Direto Data [R]</h1>
   
 
   <div class="post-date">
@@ -272,30 +271,30 @@
   <link rel="stylesheet" href="style.css" type="text/css" />
 
 
-<p>O caso de hoje é uma análise de impacto do cenário pandêmico e político no mercado de renda fixa brasileiro utilizando os dados do sistema oficial do <a href="https://www.tesourodireto.com.br/">Tesouro Direto</a> (TD).<br />
-Para isso, utilizaremos a linguagem R tanto para a extração e tratamento dos dados, quanto para a geração da visualização final. No decorrer do artigo, irei detalhar todo o <a href="https://github.com/AugustoCL/NTN-B_ggplot2/blob/master/ntnbs.R">código</a> utilizado, para que no futuro você possa gerar suas próprias análises de títulos públicos com os dados do Tesouro Direto e a linguagem R.<br />
-Aqui cabe um adendo importante, para a extração dos dados do TD eu utilizei o pacote <a href="https://cran.r-project.org/web/packages/GetTDData/vignettes/gtdd-vignette_GetTDData.html">GetTDData</a> produzido pelo Professor da UFRGS <a href="https://www.msperlin.com/blog/">Marcelo S. Perlin</a>. Ele também produziu outros pacotes relevantes para a análise de finanças quantitativas e, caso tenha interesse no assunto, eu recomendo muito que depois vasculhe os demais pacotes e conteúdos produzidos pelo professor.</p>
-<div id="objetivo-final" class="section level3">
-<h3>Objetivo Final</h3>
-<p>Esta é a visualização final que iremos recriar no decorrer do artigo, nela temos as taxas de compra de títulos públicos indexadas à inflação (IPCA), as famosas NTN-B, de diferentes vencimentos entre o período de 08/2019 e 05/2020. Através dela, observamos o impacto do atual cenário pandêmico nas NTN-Bs, onde destaco o início do stress ocasionado pelo COVID19 em março e, também, o stress político e institucional gerado pela saída de Sérgio Moro do Ministério da Justiça em abril de 2020.</p>
+<p>Today’s case is an impact analysis of the pandemic and political scenario on the Brazilian fixed income market using data from the official <a href="https://www.tesourodireto.com.br/">Tesouro Direto</a> (TD) system.<br />
+For this, we will use the R language both for data extraction and processing, and for generating the final visualization. Throughout the article, I will detail all the <a href="https://github.com/AugustoCL/NTN-B_ggplot2/blob/master/ntnbs.R">code</a> used, so that in the future you can generate your own analysis of government bonds using Tesouro Direto data and the R language.<br />
+An important note: for extracting TD data, I used the <a href="https://cran.r-project.org/web/packages/GetTDData/vignettes/gtdd-vignette_GetTDData.html">GetTDData</a> package created by UFRGS Professor <a href="https://www.msperlin.com/blog/">Marcelo S. Perlin</a>. He has also produced other relevant packages for quantitative finance analysis, and if you are interested in the subject, I highly recommend you check out the other packages and content produced by the professor.</p>
+<div id="final-objective" class="section level3">
+<h3>Final Objective</h3>
+<p>This is the final visualization we will recreate throughout the article, showing the purchase rates of inflation-indexed government bonds (IPCA), the famous NTN-B, with different maturities between 08/2019 and 05/2020. Through it, we observe the impact of the current pandemic scenario on NTN-Bs, highlighting the beginning of stress caused by COVID-19 in March and also the political and institutional stress generated by the departure of Sérgio Moro from the Ministry of Justice in April 2020.</p>
 <p><img src="ntnb_plot.png" /></p>
-<p>Para aqueles que não possuem familiaridade com títulos públicos, uma rápida intuição para a interpretação das taxas seria a seguinte: quanto maior o risco de default (calote) de um país, maior a taxa de juro exigida pelo mercado para que justifique o investimento naquele título.</p>
-<p>Um exemplo claro deste fundamento são as notas de investimento (rating de crédito) que agências de crédito como Fitch Ratings, Moody’s e Standard &amp; Poor’s fornecem para cada país, após analisarem o cenário macroeconômico, político e da dívida pública, por exemplo. A título de curiosidade, segue uma visualização do G1 que explicita as diferentes classificações de ratings e seus significados. A visualização é de 2018, quando o Brasil perdeu o grau de investimento, mas mesmo defasada é extremamente útil para fortalecer o entendimento do risco-país.</p>
+<p>For those unfamiliar with government bonds, a quick intuition for interpreting rates would be: the higher a country’s default risk, the higher the interest rate demanded by the market to justify investing in that bond.</p>
+<p>A clear example of this principle is the investment grade (credit rating) that credit agencies like Fitch Ratings, Moody’s, and Standard &amp; Poor’s provide for each country, after analyzing the macroeconomic, political, and public debt scenario. Out of curiosity, here is a visualization from G1 that explains the different rating classifications and their meanings. The visualization is from 2018, when Brazil lost its investment grade, but even though dated, it is extremely useful for strengthening the understanding of country risk.</p>
 <p><img src="ratings.jpg" /></p>
-<p>Enfim, vamos ao código!</p>
+<p>Anyway, let’s get to the code!</p>
 </div>
-<div id="instalando-pacotes-e-dependências" class="section level3">
-<h3>1. Instalando pacotes e dependências</h3>
-<p>Utilizaremos os seguintes pacotes:<br />
-- <strong><code>Tidyverse</code></strong>: carrega um conjunto de pacotes utilizados em todo o workflow de datascience no R. Para o nosso caso, utilizaremos os pacotes de manipulação dos dados e geração de gráficos.<br />
-- <strong><code>ggthemes</code></strong>: carrega diferentes temas de gráficos para customizarmos nossa visualização.<br />
-- <strong><code>GetTDData</code></strong>: pacote responsável pela extração dos dados do Tesouro Direto (TD).<br />
-- <strong><code>extrafont</code></strong>: carrega um conjunto de fontes disponíveis para a customização da visualização.<br />
-- <strong><code>ggrepel</code></strong>: pacote que ajusta os rótulos dos dados automaticamente para que nenhum rótulo sobreponha outro rótulo<br />
+<div id="installing-packages-and-dependencies" class="section level3">
+<h3>1. Installing packages and dependencies</h3>
+<p>We will use the following packages:<br />
+- <strong><code>Tidyverse</code></strong>: loads a set of packages used throughout the data science workflow in R. For our case, we will use the data manipulation and chart generation packages.<br />
+- <strong><code>ggthemes</code></strong>: loads different chart themes to customize our visualization.<br />
+- <strong><code>GetTDData</code></strong>: package responsible for extracting data from Tesouro Direto (TD).<br />
+- <strong><code>extrafont</code></strong>: loads a set of available fonts for visualization customization.<br />
+- <strong><code>ggrepel</code></strong>: package that automatically adjusts data labels so that no label overlaps another.<br />
 </p>
-<p>Caso você não possua algum deles já instalados em sua máquina, será necessário instalar os pacotes faltantes da seguinte forma:</p>
+<p>If you don’t have any of them already installed on your machine, you will need to install the missing packages as follows:</p>
 <pre class="r"><code>install.packages(c(&quot;tidyverse&quot;,&quot;ggthemes&quot;,&quot;GetTDData&quot;,&quot;extrafont&quot;,&quot;ggrepel&quot;))</code></pre>
-<p>Em seguida, carregamos todos os pacotes e selecionamos a fonte que será utilizada para o nosso gráfico final (Lembrando que a fonte pode ser alterada para qualquer outra de sua escolha).<br />
+<p>Next, we load all packages and select the font to be used for our final chart (remember that the font can be changed to any other of your choice).<br />
 </p>
 <pre class="r"><code>library(tidyverse)
 library(ggthemes)
@@ -306,38 +305,38 @@ font_import()
 loadfonts(device = &quot;win&quot;)
 custom_font &lt;- &quot;Gadugi&quot;</code></pre>
 <p><br />
-A função <strong><code>font_import()</code></strong> faz o download de um conjunto de fontes, a função <strong><code>loadfonts(device= “win”)</code></strong> carrega as fontes baixadas para estarem disponíveis no R e o comando <strong><code>custom_font &lt;- “Gadugi”</code></strong> atribui à variável <strong><code>custom_font</code></strong> o nome da fonte <strong>Gadugi</strong> que será utilizada em toda visualização.</p>
+The <strong><code>font_import()</code></strong> function downloads a set of fonts, the <strong><code>loadfonts(device = "win")</code></strong> function loads the downloaded fonts to make them available in R, and the command <strong><code>custom_font &lt;- "Gadugi"</code></strong> assigns to the <strong><code>custom_font</code></strong> variable the name of the <strong>Gadugi</strong> font that will be used throughout the visualization.</p>
 <blockquote>
-<p>Dica: Para selecionar a fonte desejada use o comando fonts() apresenta no terminal o nome de todas as fontes carregadas pelos comandos anteriores.<br />
+<p>Tip: To select the desired font, use the <code>fonts()</code> command to display the names of all fonts loaded by the previous commands.<br />
 </p>
 </blockquote>
 </div>
-<div id="carregando-os-dados-do-tesouro-direto" class="section level3">
-<h3>2. Carregando os dados do Tesouro Direto</h3>
+<div id="loading-tesouro-direto-data" class="section level3">
+<h3>2. Loading Tesouro Direto data</h3>
 <pre class="r"><code># download data
 download.TD.data(asset.codes = &quot;NTN-B&quot;)
 NTNB &lt;- read.TD.files(asset.codes = &quot;NTN-B&quot;)</code></pre>
 <p><br />
-Após o carregamento dos pacotes, a função <strong><code>download.TD.data()</code></strong> efetua o download do histórico do sistema oficial do Tesouro e salva todos os arquivos dentro de uma pasta chamada “TD Files”. Em seguida, a função <strong><code>read.TD.files()</code></strong> procura a pasta “TD Files” dentro do seu diretório atual e lê todos os arquivos dentro dela, de acordo com o argumento buscado “NTN-B”.</p>
+After loading the packages, the <strong><code>download.TD.data()</code></strong> function downloads the history from the official Tesouro system and saves all files in a folder called “TD Files”. Then, the <strong><code>read.TD.files()</code></strong> function looks for the “TD Files” folder in your current directory and reads all files inside it, according to the searched argument “NTN-B”.</p>
 <blockquote>
-<p>Dicas:<br />
-- Para consultar seu diretório atual, execute o comando getwd() e, para selecionar o diretório de sua escolha, digite o atalho CTRL + SHIFT + H.<br />
-- Para a seleção de múltiplos títulos é necessário inserir um vetor com os títulos no argumento das funções. <code>assets &lt;- c(“NTN-B”, “LTN”, “NTN-C”)</code>.<br />
+<p>Tips:<br />
+- To check your current directory, run the <code>getwd()</code> command, and to select a directory of your choice, use the shortcut CTRL + SHIFT + H.<br />
+- For selecting multiple bonds, you need to pass a vector with the bond names in the function arguments: <code>assets &lt;- c("NTN-B", "LTN", "NTN-C")</code>.<br />
 </p>
 </blockquote>
-<p>Com o comando <strong><code>tail(NTNB, 10)</code></strong> é possível conferir rapidamente os 10 últimos dados da base extraida do TD.
-A base contém a data de referência (diária), o valor da taxa de compra do título, o preço de compra, o nome do título e a data de vencimento.</p>
+<p>With the <strong><code>tail(NTNB, 10)</code></strong> command, you can quickly check the last 10 rows of the extracted TD dataset.
+The dataset contains the reference date (daily), the bond purchase rate, the purchase price, the bond name, and the maturity date.</p>
 <p><img src="head_func.png" /></p>
 </div>
-<div id="tratando-os-dados" class="section level3">
-<h3>3. Tratando os dados</h3>
-<p><strong>Introdução ao Operador Pipe (%&gt;%)</strong></p>
-<p>Antes de começarmos os tratamentos dos dados, vou introduzir rapidamente o conceito do operador pipe, pois, além de ser utilizado no nosso código, ele possui vantagens na leitura de código e é amplamente utilizado na comunidade R, e você poderá se deparar com ele novamente. Para isso, eu peguei emprestado um exemplo do <a href="http://material.curso-r.com/pipe/">tutorial da curso-R</a> que apresenta um caso simples e de rápido entendimento do uso do operador.</p>
+<div id="processing-the-data" class="section level3">
+<h3>3. Processing the data</h3>
+<p><strong>Introduction to the Pipe Operator (%&gt;%)</strong></p>
+<p>Before we start processing the data, I will quickly introduce the concept of the pipe operator, because besides being used in our code, it has advantages in code readability and is widely used in the R community, and you may come across it again. For this, I borrowed an example from the <a href="http://material.curso-r.com/pipe/">Curso-R tutorial</a> that presents a simple and quick-to-understand case of using the operator.</p>
 <p><img src="pipe.png" /></p>
-<p>Em resumo, o operador pipe acumula o resultado da operação à esquerda do operador e aplica o resultado à função à direita do operador. Desta forma, é possível encadear diferentes ações que ocorrem em uma única base de dados, em uma única sequência de código altamente legível.</p>
-<p><strong>Voltando aos filtros</strong></p>
-<p>Como nosso objetivo é avaliar o impacto dos acontecimentos ocorridos em março/20 e abril/20 no mercado de títulos, devemos aplicar alguns filtros para prosseguirmos a análise.</p>
-<p>Iremos selecionar <strong>(i)</strong> as negociações que ocorreram no intervalo de Outubro/2019 a Maio/2020, <strong>(ii)</strong> os títulos NTN-B com pagamentos de juros semestrais para isolar a diferença de taxa entre títulos com e sem cupom e, por fim, <strong>(iii)</strong> selecionar alguns vencimentos específicos para não poluirmos a visualização e conseguirmos avaliar o impacto em diferentes maturidades.</p>
+<p>In summary, the pipe operator takes the result of the operation on the left side of the operator and applies it to the function on the right side of the operator. This way, it is possible to chain different actions that occur on a single dataset in a single, highly readable sequence of code.</p>
+<p><strong>Back to the filters</strong></p>
+<p>Since our goal is to evaluate the impact of the events that occurred in March/20 and April/20 on the bond market, we need to apply some filters to proceed with the analysis.</p>
+<p>We will select <strong>(i)</strong> trades that occurred between October/2019 and May/2020, <strong>(ii)</strong> NTN-B bonds with semi-annual interest payments to isolate the rate difference between bonds with and without coupons, and finally <strong>(iii)</strong> select some specific maturities to avoid cluttering the visualization and to evaluate the impact at different maturities.</p>
 <pre class="r"><code># wrangle the data
 NTNB %&gt;% 
   filter(matur.date %in% venc_ntnbs,
@@ -352,31 +351,31 @@ NTNB %&gt;%
   select(-c(yield.bid, asset.code, price.bid)) %&gt;%</code></pre>
 <p><br />
 </p>
-<p>Criamos um vetor venc_ntnbs com os vencimentos selecionados em 2020, 2024, 2035 e 2050 onde iremos filtrar vencimentos.</p>
-<p>Em seguida, filtramos as observações cuja variável <strong>matur.date</strong> é a mesma que algum dos vencimentos selecionados no vetor venc_ntnbs. Para isso, utilizamos o operador <strong><code>%in%</code></strong> dentro da função <strong><code>filter</code></strong>. O segundo filtro seleciona observações cuja variável de negociação <strong>ref.date</strong> é menor que a data 2019-08-01. O último filtro seleciona observações que não possuem o texto “Principal” na variável <strong>asset.code</strong>.</p>
-<p>Com a função mutate podemos criar diversas variáveis de uma única vez rapidamente. Primeiro multiplicamos a coluna <strong>yield.bid</strong> por 100 para uma melhor visualização no gráfico, depois criamos a variável <strong>NTN_B</strong> contendo o ano e o mês do vencimento no formato (AAAA/MM) e por último utilizamos uma condição com a função <strong><code>if_else()</code></strong> para criar a variável <strong>label</strong>, contendo o ano do vencimento na primeira observação e contendo NA nas demais observações para criarmos o rótulo do vencimento no gráfico.</p>
-<p>Por fim, a função <strong><code>arrange()</code></strong> ordena a tabela através das variáveis <strong>NTN_B</strong> e <strong>ref.date</strong> e retiramos as colunas <strong>yield.bid</strong>, <strong>asset.code</strong> e <strong>price.bid</strong> com a função <strong><code>select()</code></strong>. Segue abaixo o output do comando <strong><code>tail(NTNB, 10)</code></strong>.</p>
+<p>We create a vector venc_ntnbs with the selected maturities in 2020, 2024, 2035, and 2050 to filter by maturity.</p>
+<p>Then, we filter observations whose <strong>matur.date</strong> variable matches one of the selected maturities in the venc_ntnbs vector. For this, we use the <strong><code>%in%</code></strong> operator inside the <strong><code>filter</code></strong> function. The second filter selects observations whose <strong>ref.date</strong> trading variable is before 2019-08-01. The last filter selects observations that do not contain the text “Principal” in the <strong>asset.code</strong> variable.</p>
+<p>With the mutate function, we can create several variables at once quickly. First, we multiply the <strong>yield.bid</strong> column by 100 for better visualization in the chart, then we create the <strong>NTN_B</strong> variable containing the year and month of maturity in the (YYYY/MM) format, and finally we use a condition with the <strong><code>if_else()</code></strong> function to create the <strong>label</strong> variable, containing the maturity year in the first observation and NA in the remaining observations to create the maturity label in the chart.</p>
+<p>Finally, the <strong><code>arrange()</code></strong> function sorts the table by the <strong>NTN_B</strong> and <strong>ref.date</strong> variables, and we remove the <strong>yield.bid</strong>, <strong>asset.code</strong>, and <strong>price.bid</strong> columns with the <strong><code>select()</code></strong> function. Below is the output of the <strong><code>tail(NTNB, 10)</code></strong> command.</p>
 <p><img src="head_func2.png" /></p>
 </div>
-<div id="construindo-a-visualização" class="section level3">
-<h3>4. Construindo a visualização</h3>
-<p>Agora entraremos na parte mais complexa do código devido ao uso de inúmeras funções distintas, com cada uma delas contendo vários argumentos. Como seria inviável explicar item por item, vou passar uma visão geral sobre quais são as funções que geram os principais elementos do nosso gráfico final, dando insumos para que você encontre as respostas de dúvidas futuras sobre o código completo nas documentações das funções. Além disso, dúvidas e/ou sugestões nos comentários também são bem vindas. =]</p>
-<p>Inicialmente, somente estas duas linhas do pacote <strong><code>ggplot2</code></strong> contido no pacote <strong><code>tidyverse</code></strong> são capazes de gerar nosso gráfico. Porém, apesar da visualização ser esclarecedora, ela não é nem um pouco atrativa esteticamente.</p>
+<div id="building-the-visualization" class="section level3">
+<h3>4. Building the visualization</h3>
+<p>Now we enter the most complex part of the code due to the use of numerous distinct functions, each with several arguments. Since it would be impractical to explain item by item, I will provide an overview of which functions generate the main elements of our final chart, giving you the resources to find answers to future questions about the complete code in the function documentation. Additionally, questions and/or suggestions in the comments are also welcome. =]</p>
+<p>Initially, just these two lines from the <strong><code>ggplot2</code></strong> package (contained in the <strong><code>tidyverse</code></strong> package) are capable of generating our chart. However, although the visualization is informative, it is not at all aesthetically appealing.</p>
 <pre class="r"><code># continuando do pipe acima, temos:
 ggplot(aes(x = ref.date, y =  taxa, color = NTN_B)) +
 geom_line(size = 1.5) +</code></pre>
 <p><img src="graf01.png" /></p>
-<p>Para melhorar esteticamente nossa visualização, precisamos customizar os elementos do gráfico como um todo, ajustar nomes de eixos e títulos, adicionar créditos e fonte, substituir a legenda por rótulos dentro do gráfico com apenas o ano de vencimento e, por fim, indicar os períodos de destaque através de linhas, setas e rótulos.</p>
-<p>Pois bem, começando com os destaques da nossa análise, utilizei a função <strong><code>geom_vline()</code></strong> para criar as linhas verticais para cada um dos dias, a função <strong><code>geom_label()</code></strong> para criar os rótulos com os textos “Corona Day” e “Moro Day” e a função <strong><code>geom_curve()</code></strong> para criar as curvas que ligam os rótulos às linhas verticais. Para todas as funções é necessário indicar, através dos argumentos, as posições dos elementos nos eixos, junto com cores e elementos específicos. Adicionalmente, utilizei a função <strong><code>geom_label_repel()</code></strong> do pacote <strong><code>ggrepel</code></strong> para criar os rótulos com o vencimento de cada título.</p>
+<p>To aesthetically improve our visualization, we need to customize the chart elements as a whole, adjust axis names and titles, add credits and source, replace the legend with labels inside the chart showing only the maturity year, and finally highlight the key periods using lines, arrows, and labels.</p>
+<p>So, starting with the highlights of our analysis, I used the <strong><code>geom_vline()</code></strong> function to create vertical lines for each of the days, the <strong><code>geom_label()</code></strong> function to create labels with the text “Corona Day” and “Moro Day”, and the <strong><code>geom_curve()</code></strong> function to create curves connecting the labels to the vertical lines. For all functions, it is necessary to specify, through the arguments, the positions of the elements on the axes, along with colors and specific elements. Additionally, I used the <strong><code>geom_label_repel()</code></strong> function from the <strong><code>ggrepel</code></strong> package to create labels with each bond’s maturity.</p>
 <p><img src="graf02.png" /></p>
-<p>Em seguida, renomeei eixos e títulos, adicionei crédito e fonte através de funções como <strong><code>ggtitle()</code></strong>, <strong><code>xlab()</code></strong>, <strong><code>ylab()</code></strong> e <strong><code>caption()</code></strong>. Também adicionei um tema de gráfico, conforme o meu gosto pessoal utilizando o padrão <strong><code>theme_clean()</code></strong> do pacote <strong><code>ggthemes</code></strong>. Além disso, foi necessário fazer alguns ajustes internos ao tema escolhido utilizando a função <strong><code>theme()</code></strong>, como excluir a legenda que não era mais necessária e centralizar o título.</p>
-<p><em>Dicas:</em>
-<em>(i) Faça testes utilizando diferentes temas do pacote ggplot2 e também do ggthemes para você descobrir diversos temas de gráfico que podem agradar você.</em>
-<em>ii) Fazendo ajustes dentro da função theme() é possível customizar QUALQUER elemento do seu gráfico.</em></p>
+<p>Next, I renamed axes and titles, added credits and source using functions like <strong><code>ggtitle()</code></strong>, <strong><code>xlab()</code></strong>, <strong><code>ylab()</code></strong>, and <strong><code>caption()</code></strong>. I also added a chart theme according to my personal taste, using the <strong><code>theme_clean()</code></strong> standard from the <strong><code>ggthemes</code></strong> package. Additionally, some internal adjustments to the chosen theme were necessary using the <strong><code>theme()</code></strong> function, such as removing the legend (which was no longer needed) and centering the title.</p>
+<p><em>Tips:</em>
+<em>(i) Try using different themes from the ggplot2 package as well as ggthemes to discover various chart themes that may appeal to you.</em>
+<em>(ii) By making adjustments inside the theme() function, you can customize ANY element of your chart.</em></p>
 <p><img src="graf03.png" /></p>
-<p>Por fim, escolhi uma paleta de cores diferente com a função <strong><code>scale_color_brewer()</code></strong> e fiz ajustes nas escalas de data e taxa com as funções <strong><code>scale_x_date()</code></strong> e <strong><code>scale_y_continuous()</code></strong>, ajustando formato de data e decimal da taxa. Após isso, utilizei a função <strong><code>ggsave()</code></strong> para adicionar as dime nsões desejadas para o gráfico, resultando na nossa visualização final.</p>
+<p>Finally, I chose a different color palette with the <strong><code>scale_color_brewer()</code></strong> function and made adjustments to the date and rate scales with the <strong><code>scale_x_date()</code></strong> and <strong><code>scale_y_continuous()</code></strong> functions, adjusting the date format and rate decimal places. After that, I used the <strong><code>ggsave()</code></strong> function to set the desired dimensions for the chart, resulting in our final visualization.</p>
 <p><img src="ntnb_plot.png" /></p>
-<p>Caso deseje baixar e reproduzir o código completo, acesse esse <a href="https://github.com/AugustoCL/NTN-B_ggplot2/blob/master/ntnbs.R">link</a> no github.</p>
+<p>If you wish to download and reproduce the complete code, access this <a href="https://github.com/AugustoCL/NTN-B_ggplot2/blob/master/ntnbs.R">link</a> on github.</p>
 </div>
 
   </div>
@@ -397,15 +396,11 @@ geom_line(size = 1.5) +</code></pre>
   </li>
   
   <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/finan%C3%A7as/" class="tag-link">finanças</a>
+    <a href="https://augustocl.github.io/AugustoLeal/tags/finance/" class="tag-link">Finance</a>
   </li>
   
   <li>
     <a href="https://augustocl.github.io/AugustoLeal/tags/ettj/" class="tag-link">ETTJ</a>
-  </li>
-  
-  <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/juros/" class="tag-link">juros</a>
   </li>
   </ul>
 </div>
@@ -417,31 +412,31 @@ geom_line(size = 1.5) +</code></pre>
      href="#"
      title="Share on Twitter"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/"
-     data-text="Analisando Dados do Tesouro Direto [R]"><i class="fab fa-twitter"></i></a>
+     data-text="Analyzing Tesouro Direto Data [R]"><i class="fab fa-twitter"></i></a>
 
   <a class="linkedin-share-button"
      href="#"
      title="Share on LinkedIn"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/"
-     data-text="Analisando Dados do Tesouro Direto [R]"><i class="fab fa-linkedin-in"></i></a>
+     data-text="Analyzing Tesouro Direto Data [R]"><i class="fab fa-linkedin-in"></i></a>
 
   <a class="facebook-share-button"
      href="#"
      title="Share on Facebook"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/"
-     data-text="Analisando Dados do Tesouro Direto [R]"><i class="fab fa-facebook"></i></a>
+     data-text="Analyzing Tesouro Direto Data [R]"><i class="fab fa-facebook"></i></a>
 
   <a class="telegram-share-button"
      href="#"
      title="Share on Telegram"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/"
-     data-text="Analisando Dados do Tesouro Direto [R]"><i class="fab fa-telegram"></i></a>
+     data-text="Analyzing Tesouro Direto Data [R]"><i class="fab fa-telegram"></i></a>
 
   <a class="pinterest-share-button"
      href="#"
      title="Share on Pinterest"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/"
-     data-text="Analisando Dados do Tesouro Direto [R]"><i class="fab fa-pinterest"></i></a>
+     data-text="Analyzing Tesouro Direto Data [R]"><i class="fab fa-pinterest"></i></a>
 </div>
 
 
@@ -452,7 +447,7 @@ geom_line(size = 1.5) +</code></pre>
   <footer>
   <div>
     <p>
-      &copy; Augusto Leal 2021
+      &copy; Augusto Leal 2026
 
       &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">CC BY-SA 4.0</a>
 

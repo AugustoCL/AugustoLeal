@@ -17,12 +17,12 @@
     </item>
     
     <item>
-      <title>Webscraping e visualização animada da ETTJ [Python] e [R]</title>
+      <title>Webscraping and animated visualization of ETTJ [Python] and [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</link>
       <pubDate>Fri, 30 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</guid>
-      <description>Esse projeto utiliza o modelo de curvas de juros NelsonSiegelSvensson, que é utilizado pela SUSEP, ANBIMA e diversos Bancos Centrais pelo mundo, para a gerar:- O histórico das curvas de juros futuras pré, ipca, igpm e tr extraídas diretamente do site da SUSEP via Webscraping.</description>
+      <description>This project uses the NelsonSiegelSvensson yield curve model, which is used by SUSEP, ANBIMA, and several Central Banks worldwide, to generate:- The history of future yield curves pre, ipca, igpm, and tr extracted directly from the SUSEP website via Webscraping.</description>
     </item>
     
   </channel>

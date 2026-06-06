@@ -8,12 +8,12 @@
     <language>en</language>
     <lastBuildDate>Sun, 25 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://augustocl.github.io/AugustoLeal/tags/gif/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Analisando Dados do Tesouro Direto [R]</title>
+      <title>Analyzing Tesouro Direto Data [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</link>
       <pubDate>Sun, 25 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</guid>
-      <description>O caso de hoje é uma análise de impacto do cenário pandêmico e político no mercado de renda fixa brasileiro utilizando os dados do sistema oficial do Tesouro Direto (TD).</description>
+      <description>Today’s case is an impact analysis of the pandemic and political scenario on the Brazilian fixed income market using data from the official Tesouro Direto (TD) system.</description>
     </item>
     
   </channel>
