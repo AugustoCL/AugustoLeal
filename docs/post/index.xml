@@ -44,48 +44,48 @@
     </item>
     
     <item>
-      <title>Criando Base de Dados via Webscraping da ANBIMA [R]</title>
+      <title>Creating a Database via Webscraping from ANBIMA [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</link>
       <pubDate>Sat, 22 May 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-05-22-criando-bd-webscraping/</guid>
-      <description>Neste post vou ensinar como criar um script de webscraping com R e como automatizar a execução deste script com o task scheduler do Windows.</description>
+      <description>In this post, I will teach how to create a webscraping script with R and how to automate its execution using Windows task scheduler.</description>
     </item>
     
     <item>
-      <title>Webscraping e visualização animada da ETTJ [Python] e [R]</title>
+      <title>Webscraping and animated visualization of ETTJ [Python] and [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</link>
       <pubDate>Fri, 30 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-30-curva-juros/</guid>
-      <description>Esse projeto utiliza o modelo de curvas de juros NelsonSiegelSvensson, que é utilizado pela SUSEP, ANBIMA e diversos Bancos Centrais pelo mundo, para a gerar:- O histórico das curvas de juros futuras pré, ipca, igpm e tr extraídas diretamente do site da SUSEP via Webscraping.</description>
+      <description>This project uses the NelsonSiegelSvensson yield curve model, which is used by SUSEP, ANBIMA, and several Central Banks worldwide, to generate:- The history of future yield curves pre, ipca, igpm, and tr extracted directly from the SUSEP website via Webscraping.</description>
     </item>
     
     <item>
-      <title>Analisando um Portfólio de Ações [R] [Shiny]</title>
+      <title>Analyzing a Stock Portfolio [R] [Shiny]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-portf-acoes/</link>
       <pubDate>Thu, 29 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-portf-acoes/</guid>
-      <description>Esse projeto é um dashboard interativo onde é possível analisar um portfólio de até 5 ativos, a partir de 4 visões (retorno, desvio padrão, assimetria e curtose).</description>
+      <description>This project is an interactive dashboard where you can analyze a portfolio of up to 5 assets, from 4 viewpoints (return, standard deviation, skewness, and kurtosis).</description>
     </item>
     
     <item>
-      <title>Monitor do IPCA [R]</title>
+      <title>IPCA Monitor [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-28-monitor-ipca/</link>
       <pubDate>Wed, 28 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-28-monitor-ipca/</guid>
-      <description>Este projeto gera um dashboard interativo que monitora o Índice de Preços ao Consumidor Amplo (IPCA) com dados alimentados diretamente do IBGE através da API SIDRA.</description>
+      <description>This project generates an interactive dashboard that monitors the Broad Consumer Price Index (IPCA) with data fed directly from IBGE through the SIDRA API.</description>
     </item>
     
     <item>
-      <title>Analisando Dados do Tesouro Direto [R]</title>
+      <title>Analyzing Tesouro Direto Data [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</link>
       <pubDate>Sun, 25 Apr 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-04-29-tesouro-direto-com-r/</guid>
-      <description>O caso de hoje é uma análise de impacto do cenário pandêmico e político no mercado de renda fixa brasileiro utilizando os dados do sistema oficial do Tesouro Direto (TD).</description>
+      <description>Today’s case is an impact analysis of the pandemic and political scenario on the Brazilian fixed income market using data from the official Tesouro Direto (TD) system.</description>
     </item>
     
   </channel>

@@ -8,7 +8,15 @@ description: Blog to share ideas and topics of mmy interests.
 title: About me
 ---
 
-I'm an Actuarial Analyst in [Zurich Seguros S.A](https://www.zurich.com/), graduated in [Actuarial Science](https://www.beanactuary.org/) and an eternal curious about all topics related to data. I aim to be able to solve many types of problems using different quantitative methods available. That's why I use and study different subjects and tools, without any preference for them. 
+I'm a Data Scientist with 6+ years of experience in financial services and insurance, specializing in Al/ML and the development of robust data pipelines, driving business value through end-to-end ML solutions. 
+
+Also had a background in actuarial science as an Actuary, applying statistics and programming to technical reserves and risk management.
+
+Skills: Machine Learning | Statistics | Data Mining | Python (scikit-learn, pandas, numpy, scipy, seaborn, plotly) | SQL | R | Julia | AWS | Feature Engineering
+
+🔗 GitHub: https://github.com/AugustoCL
+
+✍️ Blog: https://augustocl.github.io/AugustoLeal
 
 Here you will find posts on different subjects:  
 
