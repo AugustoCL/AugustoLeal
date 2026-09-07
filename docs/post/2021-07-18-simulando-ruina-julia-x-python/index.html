@@ -5,27 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="generator" content="Hugo 0.81.0" />
 
-  <title>Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python] &middot; AUGUSTO LEAL</title>
+  <title>Ruin Probability via Stochastic Process Simulation [Julia] vs [Python] &middot; AUGUSTO LEAL</title>
 
-  <meta name="description" content="Simulando a probabilidade de ruína via Monte-Carlo &#43; análise de performance entre Julia e Python" />
+  <meta name="description" content="Simulating ruin probability via Monte-Carlo &#43; performance analysis between Julia and Python" />
 
   
 
-<meta itemprop="name" content="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]">
-<meta itemprop="description" content="Simulando a probabilidade de ruína via Monte-Carlo &#43; análise de performance entre Julia e Python"><meta itemprop="datePublished" content="2021-07-18T00:00:00&#43;00:00" />
+<meta itemprop="name" content="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]">
+<meta itemprop="description" content="Simulating ruin probability via Monte-Carlo &#43; performance analysis between Julia and Python"><meta itemprop="datePublished" content="2021-07-18T00:00:00&#43;00:00" />
 <meta itemprop="dateModified" content="2021-07-18T00:00:00&#43;00:00" />
-<meta itemprop="wordCount" content="2137"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
-<meta itemprop="keywords" content="simulacao,monte-carlo,modelagem,atuaria," />
+<meta itemprop="wordCount" content="2056"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
+<meta itemprop="keywords" content="simulation,monte-carlo,modeling,actuarial," />
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
 
-<meta name="twitter:title" content="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"/>
-<meta name="twitter:description" content="Simulando a probabilidade de ruína via Monte-Carlo &#43; análise de performance entre Julia e Python"/>
+<meta name="twitter:title" content="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"/>
+<meta name="twitter:description" content="Simulating ruin probability via Monte-Carlo &#43; performance analysis between Julia and Python"/>
 
 
-<meta property="og:title" content="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]" />
-<meta property="og:description" content="Simulando a probabilidade de ruína via Monte-Carlo &#43; análise de performance entre Julia e Python" />
+<meta property="og:title" content="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]" />
+<meta property="og:description" content="Simulating ruin probability via Monte-Carlo &#43; performance analysis between Julia and Python" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/" /><meta property="og:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/><meta property="article:section" content="post" />
 <meta property="article:published_time" content="2021-07-18T00:00:00&#43;00:00" />
@@ -69,7 +69,7 @@
       "@type": "WebPage",
       "@id": "https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/#webpage",
       "url": "https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/",
-      "name": "Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]",
+      "name": "Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]",
       "isPartOf": {
         "@id": "https://augustocl.github.io/AugustoLeal/#website"
       },
@@ -78,7 +78,7 @@
       },
       "datePublished": "2021-07-18T00:00:00+00:00",
       "dateModified": "2021-07-18T00:00:00+00:00",
-      "description": "Simulando a probabilidade de ruína via Monte-Carlo + análise de performance entre Julia e Python",
+      "description": "Simulating ruin probability via Monte-Carlo + performance analysis between Julia and Python",
       "inLanguage": "en",
       "potentialAction": [
         {
@@ -97,17 +97,17 @@
       "mainEntityOfPage": {
         "@id": "https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/#webpage"
       },
-      "headline": "Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]",
+      "headline": "Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]",
       "datePublished": "2021-07-18T00:00:00+00:00",
       "dateModified": "2021-07-18T00:00:00+00:00",
       "publisher": {
         "@id": "https://augustocl.github.io/AugustoLeal/#author"
       },
       "keywords": [
-        "simulacao",
+        "simulation",
         "monte-carlo",
-        "modelagem",
-        "atuaria"
+        "modeling",
+        "actuarial"
       ],
       "articleSection": [
         "julia",
@@ -262,11 +262,11 @@
 
   <main class="content container">
   <div class="post">
-  <h1 class="title">Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]</h1>
+  <h1 class="title">Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]</h1>
   
 
   <div class="post-date">
-    <time datetime="2021-07-18T00:00:00Z">Jul 18, 2021</time> <span class="readtime">&middot; 11 min read</span>
+    <time datetime="2021-07-18T00:00:00Z">Jul 18, 2021</time> <span class="readtime">&middot; 10 min read</span>
   </div>
 
   <div>
@@ -274,36 +274,36 @@
   <link rel="stylesheet" href="style.css" type="text/css" />
 
 
-<div id="introdução-do-problema-e-a-linguagem-julia" class="section level2">
-<h2>Introdução do problema e a linguagem Julia</h2>
-<p>Recentemente tenho utilizado a linguagem de programação <a href="https://julialang.org/">Julia</a> para problemas de simulação ou de problemas que necessitem bastante processamento computacional. Inclusive, utilizei ela no meu Trabalho de Conclusão de Curso (TCC) e isso foi uma boa forma de alavancar o aprendizado da nova ferramenta.</p>
-<p>Eu escolhi ela devido a capacidade de resolver o problema das duas linguagens, <a href="https://www.nature.com/articles/d41586-019-02310-3">two language problems</a>, ao permitir (i) prototipar um código funcional e (ii) alcançar uma excelente performance computacional, tudo isso sem a necessidade de reescrever o algoritmo novamente em uma linguagem compilada como o C/C++, por exemplo.</p>
-<p>Então quero compartilhar um caso em que o uso da linguagem foi vantajoso computacionalmente e que, provavelmente, muitos alunos de ciências atuariais irão se deparar no decorrer do curso, que é o cálculo da probabilidade de ruína de uma seguradora através de simulações de Cramér-Lundberg via simulação de monte-carlo.</p>
+<div id="problem-introduction-and-the-julia-language" class="section level2">
+<h2>Problem Introduction and the Julia Language</h2>
+<p>I have recently been using the <a href="https://julialang.org/">Julia</a> programming language for simulation problems or problems that require heavy computational processing. I even used it in my undergraduate thesis, which was a great way to boost my learning of this new tool.</p>
+<p>I chose it because of its ability to solve the <a href="https://www.nature.com/articles/d41586-019-02310-3">two-language problem</a>, by allowing (i) rapid prototyping of functional code and (ii) achieving excellent computational performance, all without the need to rewrite the algorithm in a compiled language like C/C++.</p>
+<p>So I want to share a case where using Julia was computationally advantageous and that many actuarial science students will likely encounter during their studies: calculating the ruin probability of an insurance company through Cramér-Lundberg simulations via Monte Carlo simulation.</p>
 <blockquote>
-<p>Caso queiram conferir todos os códigos implementados sem precisar conferir todo o passo-a-passo abaixo, segue o <a href="https://github.com/AugustoCL/cramer_lundberg_algorithm">repositório</a> do github.</p>
+<p>If you want to check all the implemented code without going through the entire step-by-step below, here is the <a href="https://github.com/AugustoCL/cramer_lundberg_algorithm">repository</a> on github.</p>
 </blockquote>
-<p>O algoritmo simula o patrimônio líquido de uma seguradora no tempo (discreto) de 10 anos (120 meses), visando obter a probabilidade de ruína da companhia ao calcular a razão entre os casos simulados que houveram ruína e o total de casos simulados. Aqui irei abordar o caso clássico, mas futuramente posso trazer variações mais avançadas que incorporam mais variáveis relevantes para o problema.</p>
+<p>The algorithm simulates an insurance company's net worth over a discrete time period of 10 years (120 months), aiming to obtain the company's ruin probability by calculating the ratio between simulated cases that resulted in ruin and the total number of simulated cases. Here I will cover the classic case, but I may bring more advanced variations that incorporate additional relevant variables in the future.</p>
 <blockquote>
-<p>Eu também apresentarei os mesmos passos em <strong>Julia</strong> e <strong>Python</strong> para que no final o leitor possa reproduzir e comparar o tempo de processamento de ambos na sua máquina pessoal.</p>
+<p>I will also present the same steps in <strong>Julia</strong> and <strong>Python</strong> so that the reader can reproduce and compare the processing time of both on their personal machine.</p>
 </blockquote>
 </div>
-<div id="premissas-do-problema" class="section level2">
-<h2>Premissas do problema</h2>
+<div id="problem-assumptions" class="section level2">
+<h2>Problem Assumptions</h2>
 <ul>
-<li>Serão avaliado 120 meses (10 anos) do patrimônio líquido da empresa</li>
-<li>É assumido um prêmio constante de 500 reais por cliente</li>
-<li>A adesão de novos clientes é regida por uma distribuição <span class="math inline">\(Poisson(\lambda)\)</span> com média 50. (<span class="math inline">\(n_p\)</span>)</li>
-<li>É incorporado uma desistência de 5%, considerada antes das novas adesões</li>
-<li>Para o cálculo do Sinistro Agregado, <span class="math inline">\(S_t\)</span>:
+<li>120 months (10 years) of the company's net worth will be evaluated</li>
+<li>A constant premium of 500 reais per client is assumed</li>
+<li>New client acquisition follows a <span class="math inline">\(Poisson(\lambda)\)</span> distribution with mean 50. (<span class="math inline">\(n_p\)</span>)</li>
+<li>A 5% churn rate is incorporated, considered before new acquisitions</li>
+<li>For the Aggregate Claim calculation, <span class="math inline">\(S_t\)</span>:
 <ul>
-<li>O número de sinistros <span class="math inline">\(n_t\)</span> segue uma distrib. <span class="math inline">\(Poisson(\lambda)\)</span> com média igual a 10% da base de clientes naquele mês</li>
-<li>Cada sinistro, <span class="math inline">\(X_t\)</span>, segue uma distrib. <span class="math inline">\(Exp(\alpha)\)</span> de média 5000.</li>
+<li>The number of claims <span class="math inline">\(n_t\)</span> follows a <span class="math inline">\(Poisson(\lambda)\)</span> distribution with mean equal to 10% of the client base that month</li>
+<li>Each claim, <span class="math inline">\(X_t\)</span>, follows an <span class="math inline">\(Exp(\alpha)\)</span> distribution with mean 5000.</li>
 </ul></li>
 </ul>
 </div>
-<div id="número-de-segurados-com-5-de-desistência-novos-clientes" class="section level2">
-<h2>Número de segurados com 5% de desistência + novos clientes</h2>
-<p>Ao considerarmos um número de clientes inicial (<span class="math inline">\(n_0\)</span>) e as premissas de 5% de desistência dos segurados atuais + o acréscimo de novos segurados (<span class="math inline">\(n_p\)</span>) que segue uma distribuição de <span class="math inline">\(Poisson(\lambda)\)</span>, podemos obter os seguintes passos para o tempo t=1 e t=2.</p>
+<div id="number-of-policyholders-with-5-churn-new-clients" class="section level2">
+<h2>Number of policyholders with 5% churn + new clients</h2>
+<p>Considering an initial number of clients (<span class="math inline">\(n_0\)</span>) and the assumptions of 5% churn of current policyholders plus the addition of new policyholders (<span class="math inline">\(n_p\)</span>) following a <span class="math inline">\(Poisson(\lambda)\)</span> distribution, we can derive the following steps for time t=1 and t=2.</p>
 <p><span class="math display">\[
 n_1 = 0,95 \cdot n_0 + n_p \\
 n_2 = 0,95 \cdot n_1 + n_p \\
@@ -311,39 +311,39 @@ n_2 = 0,95(0,95 \cdot n_0 + n_p) + n_p \\
 n_2 = 0,95^2 \cdot n_0 + 0,95 \cdot n_p + n_p \\
 n_2 = 0,95^2 \cdot n_0 + (0,95 + 1)n_p 
 \]</span></p>
-<p>Quando generalizamos essa função em t, temos que:</p>
+<p>When we generalize this function in t, we get:</p>
 <p><span class="math display">\[n_t = 0,95^tn_0 + (0,95^{t-1} + ... + 0,95 + 1)n_p\]</span></p>
-<p>Como esse somatório é uma série geométrica, podemos obter as seguintes equivalências <span class="math inline">\((0,95^{t-1} + ... + 0,95 + 1) = \frac{1-0,95^t}{1-0,95} = \frac{1-0,95^t}{0,05} = 20 * (1 - 0,95^t)\)</span>, e assim resultamos na equação final aplicada no algoritmo.</p>
+<p>Since this summation is a geometric series, we can obtain the following equivalences <span class="math inline">\((0,95^{t-1} + ... + 0,95 + 1) = \frac{1-0,95^t}{1-0,95} = \frac{1-0,95^t}{0,05} = 20 * (1 - 0,95^t)\)</span>, thus resulting in the final equation applied in the algorithm.</p>
 <p><span class="math display">\[n_t = 0,95^tn_0 + 20(1-0,95^t)n_p\]</span></p>
 </div>
-<div id="metodologia" class="section level2">
-<h2>Metodologia</h2>
-<p>O <a href="https://www.maxwell.vrac.puc-rio.br/15509/15509_3.PDF">modelo clássico</a> de Cramer-Lundberg é um processo estocástico que simula o comportamento do patrimônio líquido através da seguinte fórmula discreta:</p>
+<div id="methodology" class="section level2">
+<h2>Methodology</h2>
+<p>The <a href="https://www.maxwell.vrac.puc-rio.br/15509/15509_3.PDF">classic model</a> of Cramer-Lundberg is a stochastic process that simulates the behavior of net worth through the following discrete formula:</p>
 <p><span class="math display">\[U_t = U_{t-1} + P_t - S_t, \;\;\; t \ge 1\]</span></p>
-<p>em que <span class="math inline">\(t = 1,...,n\)</span></p>
-<p>Nele, assumimos um valor de patrimônio inicial (<span class="math inline">\(U_0\)</span>) para o início da passagem do tempo <span class="math inline">\(t\)</span>, que será um parâmetro de estudo de cenários. Em seguida, assume-se que <span class="math inline">\(P_t = c \cdot n_t\)</span>, onde o valor de <strong>prêmio</strong> do período é a constante de prêmio vezes o número de clientes do período, conforme premissa adotada.</p>
-<p>Por fim, adentramos no cálculo do <strong>Sinistro Agregado</strong> ou Sinistro Convoluto (<span class="math inline">\(S_t\)</span>), que é basicamente a convolução das duas variáveis aleatórias seguinte:</p>
+<p>where <span class="math inline">\(t = 1,...,n\)</span></p>
+<p>We assume an initial net worth value (<span class="math inline">\(U_0\)</span>) at the start of time <span class="math inline">\(t\)</span>, which will be a scenario study parameter. Next, we assume <span class="math inline">\(P_t = c \cdot n_t\)</span>, where the <strong>premium</strong> value for the period is the premium constant times the number of clients in that period, according to the adopted assumption.</p>
+<p>Finally, we move to the calculation of the <strong>Aggregate Claim</strong> or Convoluted Claim (<span class="math inline">\(S_t\)</span>), which is basically the convolution of the following two random variables:</p>
 <ul>
-<li><span class="math inline">\(N \sim Poisson(\alpha = 0.1*n_t)\)</span>, que simula a quantidade de sinistros ocorridos.</li>
-<li><span class="math inline">\(X \sim Exp(\lambda = 1/5000)\)</span>, que simula a severidade dos sinitros ocorridos.</li>
+<li><span class="math inline">\(N \sim Poisson(\alpha = 0.1*n_t)\)</span>, which simulates the number of claims that occurred.</li>
+<li><span class="math inline">\(X \sim Exp(\lambda = 1/5000)\)</span>, which simulates the severity of the claims.</li>
 </ul>
-<p>Dessa forma, tem-se como Sinistro Agregado a seguinte fórmula:</p>
+<p>Thus, the Aggregate Claim is given by the following formula:</p>
 <p><span class="math display">\[S_t = \sum_{i=1}^{n_t} X_i\]</span>
-em que simula-se inicialmente o número de sinistros ocorridos (<span class="math inline">\(n_t\)</span>) através de uma distribuição Poisson, são sorteados os valores dos sinistros ocorridos (<span class="math inline">\(X_i\)</span>) através de uma distribuição Exponencial e por fim soma-se todos os valores resultando no Sinistro Agregado do período (<span class="math inline">\(S_t\)</span>).</p>
-<p>Com isso, podemos simular, por exemplo, 5000 vezes essa trajetória do patrimônio líquido (<span class="math inline">\(U_t\)</span>) e verificar quantos casos houveram a ruína da companhia (<span class="math inline">\(U_t &lt; 0\)</span>). Desse modo, a proporção entre os casos de ruína sobre o total simulado equivale a probabilidade de ruína da seguradora, dado as premissas adotadas <span class="math inline">\(\psi(U_0) = \frac{N_{ruinas}}{N_{simulações}}\)</span>.</p>
+where the number of claims (<span class="math inline">\(n_t\)</span>) is first simulated through a Poisson distribution, the claim values (<span class="math inline">\(X_i\)</span>) are drawn from an Exponential distribution, and finally all values are summed, resulting in the period's Aggregate Claim (<span class="math inline">\(S_t\)</span>).</p>
+<p>With this, we can simulate, for example, 5000 trajectories of the net worth (<span class="math inline">\(U_t\)</span>) and check how many cases resulted in company ruin (<span class="math inline">\(U_t &lt; 0\)</span>). Thus, the proportion of ruin cases to total simulated cases equals the insurance company's ruin probability, given the adopted assumptions <span class="math inline">\(\psi(U_0) = \frac{N_{ruins}}{N_{simulations}}\)</span>.</p>
 </div>
-<div id="codando-o-algoritmo" class="section level2">
-<h2>Codando o algoritmo</h2>
-<p>Primeiro importamos os pacotes necessários para as duas linguagens.</p>
+<div id="coding-the-algorithm" class="section level2">
+<h2>Coding the Algorithm</h2>
+<p>First, we import the necessary packages for both languages.</p>
 <p><strong>Julia</strong></p>
 <pre class="julia"><code>using Distributions</code></pre>
 <p><strong>Python</strong></p>
 <pre class="python"><code>import numpy as np
 from numpy.random import exponential as expon
 from numpy.random import poisson as poiss</code></pre>
-<div id="número-de-clientes" class="section level3">
-<h3>Número de clientes</h3>
-<p>Abaixo encontra-se a implementação da equação final do número de segurados (<span class="math inline">\(N_t\)</span>), onde a função possui como argumentos o número de segurados iniciais, no tempo t=0, a distribuição Poisson correspondente a quantidade de novos clientes por mês e o valor do tempo t avaliado. Isso permite obter a quantidade de segurados em qualquer tempo t, sem a necessidade de calcular o vetor completo do instante 1 até t.</p>
+<div id="number-of-clients" class="section level3">
+<h3>Number of clients</h3>
+<p>Below is the implementation of the final equation for the number of policyholders (<span class="math inline">\(N_t\)</span>), where the function takes as arguments the initial number of policyholders at time t=0, the Poisson distribution corresponding to the number of new clients per month, and the time t being evaluated. This allows obtaining the number of policyholders at any time t without needing to compute the entire vector from time 1 to t.</p>
 <p><strong>Julia</strong></p>
 <pre class="julia"><code>function novos_clientes(n₀, poiss, t)
     C = n₀*0.95^t + 20*(1 - 0.95^t)*rand(poiss)
@@ -354,9 +354,9 @@ end</code></pre>
     clientes = N*0.95**(i-1) + 20*(1 -(0.95)**(i-1))*poiss(lbds)
     return int(clientes)</code></pre>
 </div>
-<div id="sinistro-convoluto" class="section level3">
-<h3>Sinistro Convoluto</h3>
-<p>Primeiro é sorteado o número de sinistros ocorridos na variável N, seguindo uma distribuição de Poisson. Em seguida, sorteia os N valores de sinistros que seguem a distribuição Exponencial. E por fim, soma-se todos os valores sorteados, totalizando o sinistro agregado do período.</p>
+<div id="aggregate-claim" class="section level3">
+<h3>Aggregate Claim</h3>
+<p>First, the number of claims is drawn in variable N, following a Poisson distribution. Then, N claim values are drawn following an Exponential distribution. Finally, all drawn values are summed, totaling the period's aggregate claim.</p>
 <p><strong>Julia</strong></p>
 <pre class="julia"><code>function sin_convol(expn, cliente)
     N = rand(Poisson(0.1 * cliente))
@@ -368,10 +368,10 @@ end</code></pre>
     S = expon(expn, N)
     return np.sum(S)</code></pre>
 </div>
-<div id="verificando-se-houve-ruína" class="section level3">
-<h3>Verificando se houve ruína</h3>
-<p>Dado os argumentos de k simulações, Número de segurados iniciais <span class="math inline">\(n_0\)</span>, média da Poisson <span class="math inline">\(\lambda\)</span>, média da Exponencial <span class="math inline">\(\alpha\)</span>, Patrimônio Inicial <span class="math inline">\(U_0\)</span> e valor da constante de prêmio <span class="math inline">\(c\)</span>, a função calcula o patrimônio líquido <span class="math inline">\(U_t\)</span> para cada instante <span class="math inline">\(t\)</span> e verifica se o patrimônio ruiu ou não, retornando assim o valor 1 se a empresa ruiu ou 0, caso contrário.</p>
-<p>Inicialmente criei o algoritmo fazendo o cálculo dos vetores completos (120 meses) para depois avaliar se houve ruína ou não. Porém isso é ineficiente e por isso ajustei o código para calcular cada elemento no instante t correspondente. Desse modo não há cálculos desnecessários na simulação de monte-carlo.</p>
+<div id="checking-for-ruin" class="section level3">
+<h3>Checking for Ruin</h3>
+<p>Given the arguments of k simulations, initial number of policyholders <span class="math inline">\(n_0\)</span>, Poisson mean <span class="math inline">\(\lambda\)</span>, Exponential mean <span class="math inline">\(\alpha\)</span>, Initial Net Worth <span class="math inline">\(U_0\)</span>, and premium constant <span class="math inline">\(c\)</span>, the function calculates the net worth <span class="math inline">\(U_t\)</span> for each time <span class="math inline">\(t\)</span> and checks whether ruin occurred, returning 1 if the company went bankrupt or 0 otherwise.</p>
+<p>Initially I created the algorithm by computing full vectors (120 months) and then checking for ruin. However, this is inefficient, so I adjusted the code to compute each element at the corresponding time t. This way there are no unnecessary calculations in the Monte Carlo simulation.</p>
 <p><strong>Julia</strong></p>
 <pre class="julia"><code>function testa_ruina(k, N₀, λ, α, U₀, c)
 
@@ -426,9 +426,9 @@ end</code></pre>
 
     return R</code></pre>
 </div>
-<div id="simulando-a-probabilidade-de-ruína" class="section level3">
-<h3>Simulando a probabilidade de ruína</h3>
-<p>Utilizando a função anterior é possível repetir esse teste X vezes e assim calcular a probabilidade de ruina fazendo a soma dos casos de ruína, dividido pelo número de simulações realizadas. Este cálculo de probabilidade foi encapsulado na seguinte função.</p>
+<div id="simulating-the-ruin-probability" class="section level3">
+<h3>Simulating the Ruin Probability</h3>
+<p>Using the previous function, we can repeat the test X times and thus calculate the ruin probability by summing the ruin cases and dividing by the number of simulations performed. This probability calculation was encapsulated in the following function.</p>
 <p><strong>Julia</strong></p>
 <pre class="julia"><code>function prob_ruina(n_sim; k=120, n₀=50, λ=50.0, α=5000.0, U₀=10000.0, c=500.0)
     R = Vector{Float64}(undef, n_sim)
@@ -444,15 +444,15 @@ end</code></pre>
         ruinas = np.append(ruinas, testa_ruina(K, N0, lbds, alpha, U0, C))
     return np.sum(ruinas) / NSIM</code></pre>
 </div>
-<div id="comparando-a-performance-dos-algoritmos" class="section level3">
-<h3>Comparando a performance dos algoritmos</h3>
-<p>Quando avaliamos um cenário com 5000 simulações, por exemplo, obtemos os seguintes tempos de execução.</p>
-<p>Em <strong>Julia</strong>, usamos a macro <code>@belapsed</code> do pacote <code>BenchmarkTools</code> para executar 10000 vezes a função desejada e assim retornar uma média do tempo de execução em segundos das 5000 simulações.</p>
+<div id="comparing-algorithm-performance" class="section level3">
+<h3>Comparing Algorithm Performance</h3>
+<p>When evaluating a scenario with 5000 simulations, for example, we obtain the following execution times.</p>
+<p>In <strong>Julia</strong>, we use the <code>@belapsed</code> macro from the <code>BenchmarkTools</code> package to run the desired function 10000 times and return an average execution time in seconds for the 5000 simulations.</p>
 <pre class="julia"><code>using BenchmarkTools
 
 tempo_julia = @belapsed prob_ruina(5000)</code></pre>
 <pre><code>&gt; 0.0551965</code></pre>
-<p>Em <strong>Python</strong>, é preciso fazer as múltiplas execuções manualmente para calcular a média do tempo de execução em segundos, conforme código abaixo.</p>
+<p>In <strong>Python</strong>, we need to run multiple executions manually to calculate the average execution time in seconds, as shown in the code below.</p>
 <pre class="python"><code>from timeit import default_timer as timer
 from datetime import timedelta
 import statistics
@@ -468,17 +468,17 @@ tempo_python = statistics.mean(t)
 
 print(tempo_python, &quot;seconds&quot;)</code></pre>
 <pre><code>&gt; 5.638724613333332 seconds</code></pre>
-<p>Por fim, temos a razão do tempo de execução em segundos para avaliarmos quantas vezes Julia é mais rápido que Python para o mesmo algoritmo.</p>
+<p>Finally, we compute the ratio of execution times in seconds to evaluate how many times faster Julia is compared to Python for the same algorithm.</p>
 <pre class="r"><code># razao do tempo de execução (python/julia)
 razao_tempo = py$tempo_python / julia_eval(&quot;tempo_julia&quot;)
 razao_tempo</code></pre>
 <pre><code>&gt; [1] 102.1573</code></pre>
-<p>Esse alto valor da razão de tempo de execução demonstra empiricamente que é vantajoso utilizar Julia para efetuar simulações de monte-carlo. Portanto, para a geração de múltiplos cenários irei prosseguir somente com Julia.</p>
+<p>This high execution time ratio empirically demonstrates that it is advantageous to use Julia for Monte Carlo simulations. Therefore, for generating multiple scenarios, I will proceed with Julia only.</p>
 </div>
 </div>
-<div id="avaliando-diferentes-cenários" class="section level2">
-<h2>Avaliando diferentes cenários</h2>
-<p>Visando compreender o impacto do capital inicial e do número de segurados iniciais na probabilidade de ruína, gerei 24 cenários diferentes que consideram os valores de 50, 80 e 100 para o número de segurados, e para o capital inicial considera desde o capital 0 até 1 milhão. Abaixo estão todos os 24 cenários que são todas as combinações das duas variáveis.</p>
+<div id="evaluating-different-scenarios" class="section level2">
+<h2>Evaluating Different Scenarios</h2>
+<p>Aiming to understand the impact of initial capital and the initial number of policyholders on the ruin probability, I generated 24 different scenarios considering values of 50, 80, and 100 policyholders, and for initial capital ranging from 0 to 1 million. Below are all 24 scenarios, which are all combinations of the two variables.</p>
 <pre class="julia"><code>capital = Float64[0, 10000, 30000, 50000, 70000, 100000, 500000, 1000000];
 nseg = [50, 80, 100];
 combin_prod = Base.product(nseg, capital) |&gt; collect;
@@ -504,7 +504,7 @@ combin = [combin_prod...]</code></pre>
  (50, 1.0e6)
  (80, 1.0e6)
  (100, 1.0e6)</code></pre>
-<p>Para executar as 5000 simulações nos 24 cenários diferentes, eu passo o vetor dos cenários na função <code>map()</code> para que se aplique a função da simulação em cada um dos cenários.</p>
+<p>To run the 5000 simulations across the 24 different scenarios, I pass the scenario vector to the <code>map()</code> function to apply the simulation function to each scenario.</p>
 <pre class="julia"><code>k = 5000;
 
 probs_ruina = map(combin) do x
@@ -513,9 +513,9 @@ end;
 
 results =[vcat(collect.(combin)&#39;...) probs_ruina];</code></pre>
 </div>
-<div id="análise-dos-cenários" class="section level2">
-<h2>Análise dos cenários</h2>
-<p>Com os resultados, podemos gerar a tabela base com os resultados dos cenários.</p>
+<div id="scenario-analysis" class="section level2">
+<h2>Scenario Analysis</h2>
+<p>With the results, we can generate the base table with the scenario outcomes.</p>
 <pre class="julia"><code>using DataFrames, PrettyTables
 
 df_ruina = DataFrame(nseg = results[:,1],
@@ -558,18 +558,18 @@ Resultado das 5 mil simulacoes
 │  100 │ 1000000 │      14.78 │
 └──────┴─────────┴────────────┘</code></pre>
 </div>
-<div id="aumentando-o-número-de-simulações" class="section level2">
-<h2>Aumentando o número de simulações</h2>
-<p>Como Julia permite simular um número de cenários maior que python, eu testei a execução de 5000, 50000 e 100000 simulações para avaliar a convergência dos resultados e gerei um gráfico com <code>R</code> que resume bem a análise dos cenários e do número de simulações.</p>
+<div id="increasing-the-number-of-simulations" class="section level2">
+<h2>Increasing the Number of Simulations</h2>
+<p>Since Julia allows simulating a larger number of scenarios than Python, I tested running 5000, 50000, and 100000 simulations to evaluate the convergence of results and generated a plot with <code>R</code> that summarizes the scenario analysis and the number of simulations well.</p>
 <p><img src="imgs/plot_all_simul.png" /></p>
-<p>Com o gráfico fica claro a relação inversa do capital inicial e do número de segurados com a probabilidade de ruína da seguradora. Quanto maior o capital inicial ou número de segurados iniciais, menor a chance da empresa ruir. Além disso, com 100.000 mil simulações observa-se uma boa convergência dos resultados com pouca variância nos resultados, não havendo assim a necessidade de aumentar o número de simulações para obter um resultado satisfatório.</p>
+<p>The chart clearly shows the inverse relationship between initial capital and number of policyholders with the insurance company's ruin probability. The higher the initial capital or the initial number of policyholders, the lower the chance of the company going bankrupt. Furthermore, with 100,000 simulations, good convergence is observed with little variance in the results, thus eliminating the need to increase the number of simulations to obtain satisfactory results.</p>
 </div>
-<div id="código-julia-final" class="section level2">
-<h2>Código Julia final</h2>
-<p>abaixo segue uma imagem com todo o código Julia implementado em uma imagem resumo feita na plataforma <a href="carbon.now.sh/">Carbon</a>.</p>
+<div id="final-julia-code" class="section level2">
+<h2>Final Julia Code</h2>
+<p>Below is an image with all the Julia code implemented in a summary image created on the <a href="carbon.now.sh/">Carbon</a> platform.</p>
 <p><img src="imgs/CL_simulation.png" /></p>
 <blockquote>
-<p>No seguinte <a href="https://github.com/AugustoCL/cramer_lundberg_algorithm">repositório</a> do github encontram-se os códigos mais detalhados, inclusive o script R que utilizei para a geração do gráfico final.</p>
+<p>In the following <a href="https://github.com/AugustoCL/cramer_lundberg_algorithm">repository</a> on github you can find more detailed code, including the R script I used to generate the final plot.</p>
 </blockquote>
 </div>
 
@@ -579,7 +579,7 @@ Resultado das 5 mil simulacoes
 <div>
   <ul class="tags">
   <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/simulacao/" class="tag-link">simulacao</a>
+    <a href="https://augustocl.github.io/AugustoLeal/tags/simulation/" class="tag-link">simulation</a>
   </li>
   
   <li>
@@ -587,11 +587,11 @@ Resultado das 5 mil simulacoes
   </li>
   
   <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/modelagem/" class="tag-link">modelagem</a>
+    <a href="https://augustocl.github.io/AugustoLeal/tags/modeling/" class="tag-link">modeling</a>
   </li>
   
   <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/atuaria/" class="tag-link">atuaria</a>
+    <a href="https://augustocl.github.io/AugustoLeal/tags/actuarial/" class="tag-link">actuarial</a>
   </li>
   </ul>
 </div>
@@ -603,31 +603,31 @@ Resultado das 5 mil simulacoes
      href="#"
      title="Share on Twitter"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/"
-     data-text="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"><i class="fab fa-twitter"></i></a>
+     data-text="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"><i class="fab fa-twitter"></i></a>
 
   <a class="linkedin-share-button"
      href="#"
      title="Share on LinkedIn"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/"
-     data-text="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"><i class="fab fa-linkedin-in"></i></a>
+     data-text="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"><i class="fab fa-linkedin-in"></i></a>
 
   <a class="facebook-share-button"
      href="#"
      title="Share on Facebook"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/"
-     data-text="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"><i class="fab fa-facebook"></i></a>
+     data-text="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"><i class="fab fa-facebook"></i></a>
 
   <a class="telegram-share-button"
      href="#"
      title="Share on Telegram"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/"
-     data-text="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"><i class="fab fa-telegram"></i></a>
+     data-text="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"><i class="fab fa-telegram"></i></a>
 
   <a class="pinterest-share-button"
      href="#"
      title="Share on Pinterest"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/"
-     data-text="Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]"><i class="fab fa-pinterest"></i></a>
+     data-text="Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]"><i class="fab fa-pinterest"></i></a>
 </div>
 
 

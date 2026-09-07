@@ -26,21 +26,21 @@
     </item>
     
     <item>
-      <title>Probabilidade de Ruína simulando processos estocásticos [Julia] x [Python]</title>
+      <title>Ruin Probability via Stochastic Process Simulation [Julia] vs [Python]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/</link>
       <pubDate>Sun, 18 Jul 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-07-18-simulando-ruina-julia-x-python/</guid>
-      <description>Introdução do problema e a linguagem JuliaRecentemente tenho utilizado a linguagem de programação Julia para problemas de simulação ou de problemas que necessitem bastante processamento computacional.</description>
+      <description>Problem Introduction and the Julia Language I have recently been using the Julia programming language for simulation problems or problems that require heavy computational processing.</description>
     </item>
     
     <item>
-      <title>Faxina de Dados &#43; Webscraping [R]</title>
+      <title>Data Cleaning &#43; Webscraping [R]</title>
       <link>https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/</link>
       <pubDate>Sat, 29 May 2021 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/</guid>
-      <description>Este post detalha o trabalho final realizado para a conclusão do curso Faxina de Dados da Curso-R, onde foi solicitado que o trabalho tenha no mínimo:</description>
+      <description>This post details the final project for the completion of the Data Cleaning course from Curso-R, where the project required at least:</description>
     </item>
     
     <item>
@@ -104,7 +104,7 @@
       <pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate>
       
       <guid>https://augustocl.github.io/AugustoLeal/about/</guid>
-      <description>I&amp;rsquo;m an Actuarial Analyst in Zurich Seguros S.A, graduated in Actuarial Science and an eternal curious about all topics related to data.</description>
+      <description>I&amp;rsquo;m a Data Scientist with 6+ years of experience in financial services and insurance, specializing in Al/ML and the development of robust data pipelines, driving business value through end-to-end ML solutions.</description>
     </item>
     
   </channel>
