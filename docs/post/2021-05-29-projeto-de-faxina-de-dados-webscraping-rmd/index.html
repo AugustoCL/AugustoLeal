@@ -5,27 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="generator" content="Hugo 0.81.0" />
 
-  <title>Faxina de Dados &#43; Webscraping [R] &middot; AUGUSTO LEAL</title>
+  <title>Data Cleaning &#43; Webscraping [R] &middot; AUGUSTO LEAL</title>
 
-  <meta name="description" content="Trabalho final realizado para a conclusão do curso &#34;Faxina de Dados da Curso-R&#34;" />
+  <meta name="description" content="Final project for the completion of the &#34;Data Cleaning&#34; course from Curso-R" />
 
   
 
-<meta itemprop="name" content="Faxina de Dados &#43; Webscraping [R]">
-<meta itemprop="description" content="Trabalho final realizado para a conclusão do curso &#34;Faxina de Dados da Curso-R&#34;"><meta itemprop="datePublished" content="2021-05-29T00:00:00&#43;00:00" />
+<meta itemprop="name" content="Data Cleaning &#43; Webscraping [R]">
+<meta itemprop="description" content="Final project for the completion of the &#34;Data Cleaning&#34; course from Curso-R"><meta itemprop="datePublished" content="2021-05-29T00:00:00&#43;00:00" />
 <meta itemprop="dateModified" content="2021-05-29T00:00:00&#43;00:00" />
-<meta itemprop="wordCount" content="1747"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
-<meta itemprop="keywords" content="webscraping,faxina,limpeza,purrr," />
+<meta itemprop="wordCount" content="1737"><meta itemprop="image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
+<meta itemprop="keywords" content="webscraping,cleaning,purrr," />
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/>
 
-<meta name="twitter:title" content="Faxina de Dados &#43; Webscraping [R]"/>
-<meta name="twitter:description" content="Trabalho final realizado para a conclusão do curso &#34;Faxina de Dados da Curso-R&#34;"/>
+<meta name="twitter:title" content="Data Cleaning &#43; Webscraping [R]"/>
+<meta name="twitter:description" content="Final project for the completion of the &#34;Data Cleaning&#34; course from Curso-R"/>
 
 
-<meta property="og:title" content="Faxina de Dados &#43; Webscraping [R]" />
-<meta property="og:description" content="Trabalho final realizado para a conclusão do curso &#34;Faxina de Dados da Curso-R&#34;" />
+<meta property="og:title" content="Data Cleaning &#43; Webscraping [R]" />
+<meta property="og:description" content="Final project for the completion of the &#34;Data Cleaning&#34; course from Curso-R" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/" /><meta property="og:image" content="https://augustocl.github.io/AugustoLeal/images/profile1.png"/><meta property="article:section" content="post" />
 <meta property="article:published_time" content="2021-05-29T00:00:00&#43;00:00" />
@@ -69,7 +69,7 @@
       "@type": "WebPage",
       "@id": "https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/#webpage",
       "url": "https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/",
-      "name": "Faxina de Dados + Webscraping [R]",
+      "name": "Data Cleaning + Webscraping [R]",
       "isPartOf": {
         "@id": "https://augustocl.github.io/AugustoLeal/#website"
       },
@@ -78,7 +78,7 @@
       },
       "datePublished": "2021-05-29T00:00:00+00:00",
       "dateModified": "2021-05-29T00:00:00+00:00",
-      "description": "Trabalho final realizado para a conclusão do curso \"Faxina de Dados da Curso-R\"",
+      "description": "Final project for the completion of the \"Data Cleaning\" course from Curso-R",
       "inLanguage": "en",
       "potentialAction": [
         {
@@ -97,7 +97,7 @@
       "mainEntityOfPage": {
         "@id": "https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/#webpage"
       },
-      "headline": "Faxina de Dados + Webscraping [R]",
+      "headline": "Data Cleaning + Webscraping [R]",
       "datePublished": "2021-05-29T00:00:00+00:00",
       "dateModified": "2021-05-29T00:00:00+00:00",
       "publisher": {
@@ -105,8 +105,7 @@
       },
       "keywords": [
         "webscraping",
-        "faxina",
-        "limpeza",
+        "cleaning",
         "purrr"
       ],
       "articleSection": [
@@ -261,7 +260,7 @@
 
   <main class="content container">
   <div class="post">
-  <h1 class="title">Faxina de Dados &#43; Webscraping [R]</h1>
+  <h1 class="title">Data Cleaning &#43; Webscraping [R]</h1>
   
 
   <div class="post-date">
@@ -273,77 +272,77 @@
   <link rel="stylesheet" href="style.css" type="text/css" />
 
 
-<p>Este post detalha o trabalho final realizado para a conclusão do curso <a href="https://curso-r.com/cursos/faxina/">Faxina de Dados</a> da <a href="https://curso-r.com/">Curso-R</a>, onde foi solicitado que o trabalho tenha <strong>no mínimo</strong>:</p>
+<p>This post details the final project for the completion of the <a href="https://curso-r.com/cursos/faxina/">Data Cleaning</a> course from <a href="https://curso-r.com/">Curso-R</a>, where the project required <strong>at least</strong>:</p>
 <ul>
-<li>Leitura de uma base bruta que não esteja no formato <em>tidy</em>, em que cada variável é uma coluna e cada linha é uma observação.</li>
-<li>Manipulação alguma coluna de texto.</li>
-<li>Que seja salvo a base no formato <em>tidy</em>, na extensão <em>.rds</em>.</li>
+<li>Reading a raw dataset that is not in <em>tidy</em> format, where each variable is a column and each row is an observation.</li>
+<li>Manipulating some text column.</li>
+<li>Saving the dataset in <em>tidy</em> format, as a <em>.rds</em> file.</li>
 </ul>
 <blockquote>
-<p>Caso queiram conferir o código final, sem precisar conferir todo o passo-a-passo abaixo, aqui está o <a href="https://gist.github.com/AugustoCL/af32c55c15d0113f0451f3d79895c5ee">link</a> do script completo.</p>
+<p>If you want to check the final code without going through the entire step-by-step below, here is the <a href="https://gist.github.com/AugustoCL/af32c55c15d0113f0451f3d79895c5ee">link</a> to the complete script.</p>
 </blockquote>
-<p><strong>ÍNDICE</strong></p>
+<p><strong>TABLE OF CONTENTS</strong></p>
 <ul>
-<li><a href="#resumo-do-caso">Resumo do Caso</a>
+<li><a href="#case-summary">Case Summary</a>
 <ul>
-<li><a href="#base-suja-untidy">Base Suja Untidy</a></li>
-<li><a href="#base-limpa-tidy">Base Limpa Tidy</a></li>
+<li><a href="#dirty-untidy-dataset">Dirty Untidy Dataset</a></li>
+<li><a href="#clean-tidy-dataset">Clean Tidy Dataset</a></li>
 </ul></li>
-<li><a href="#executando-o-webscraping">Executando o webscraping</a>
+<li><a href="#running-the-webscraping">Running the Webscraping</a>
 <ul>
-<li><a href="#identificando-a-requisição-no-site">Identificando a requisição no site</a></li>
-<li><a href="#recriando-a-requisição-via-script-(httr,-rvest,-stringr)">Recriando a requisição via script (httr, rvest, stringr)</a></li>
-<li><a href="#solucionando-os-encodings-(stringr)">Solucionando os encodings (stringr)</a></li>
+<li><a href="#identifying-the-request-on-the-site">Identifying the request on the site</a></li>
+<li><a href="#recreating-the-request-via-script-httr-rvest-stringr">Recreating the request via script (httr, rvest, stringr)</a></li>
+<li><a href="#solving-encoding-issues-stringr">Solving encoding issues (stringr)</a></li>
 </ul></li>
-<li><a href="#limpando-os-dados-(janitor,-dplyr,-tidyr,-stringr)">Limpando os dados (janitor, dplyr, tidyr, stringr)</a></li>
-<li><a href="#aplicando-as-funções-com-múltiplas-datas-em-um-pipeline-(tidyr-+-purrr)">Aplicando as funções com múltiplas datas em um pipeline (tidyr + purrr)</a></li>
-<li><a href="#conferindo-os-resultados">Conferindo os resultados</a></li>
+<li><a href="#cleaning-the-data-janitor-dplyr-tidyr-stringr">Cleaning the Data (janitor, dplyr, tidyr, stringr)</a></li>
+<li><a href="#applying-functions-with-multiple-dates-in-a-pipeline-tidyr-purrr">Applying Functions with Multiple Dates in a Pipeline (tidyr + purrr)</a></li>
+<li><a href="#checking-the-results">Checking the Results</a></li>
 </ul>
-<div id="resumo-do-caso" class="section level2">
-<h2>1 - Resumo do Caso</h2>
-<p>Como encontrei muitas bases públicas relativamente limpas, fui atrás de bases que necessitavam de uma boa limpeza e assim me animei para executar um webscraping para obter os dados sujos.</p>
+<div id="case-summary" class="section level2">
+<h2>1 - Case Summary</h2>
+<p>Since I found many public datasets to be relatively clean, I looked for datasets that needed substantial cleaning and thus got excited to perform webscraping to obtain dirty data.</p>
 <blockquote>
-<p>Eu aproveitei também para encapsular todo o processo em funções do <code>purrr</code>, trabalhando com as column-lists do universo Tidyverse. Isso permitiu tornar o código mais legível e reprodutível, além de diminuir as linhas de código ao evitar o uso de for-loops.</p>
+<p>I also took the opportunity to encapsulate the entire process in <code>purrr</code> functions, working with list-columns from the Tidyverse universe. This made the code more readable and reproducible, while also reducing lines of code by avoiding for-loops.</p>
 </blockquote>
-<p>Então capturei os valores de consumo de energia em MWh dos 15 maiores munícipios consumidores de energia do estado de São Paulo, por ano, que estão disponíveis na seguinte <a href="http://dadosenergeticos.energia.sp.gov.br/portalcev2/intranet/Eletricidade/index.html">página</a> da Secretaria de Infraestrutura e Meio Ambiente de SP.</p>
+<p>So I captured the energy consumption values in MWh of the 15 largest energy-consuming municipalities in the state of São Paulo, by year, available on the following <a href="http://dadosenergeticos.energia.sp.gov.br/portalcev2/intranet/Eletricidade/index.html">page</a> of the São Paulo Department of Infrastructure and Environment.</p>
 <p><img src="imgs/00.png" /></p>
-<p>No retângulo vermelho destacado na imagem há uma caixa de seleção do ano dessa tabela que possui informações de 2006 até 2019. Portanto a base completa possui cerca de 210 observações (14x15).</p>
-<p>Esta base pode ser considerada <em>untidy</em> pois temos várias colunas que representam a mesma informação do tipo de consumo. Então para transformarmos a base no formato <em>tidy</em> é necessário que essas colunas sejam transformadas em uma única variável chamada “tipo_consumo”.</p>
-<div id="base-suja-untidy" class="section level3">
-<h3>1.1 - Base Suja Untidy</h3>
-<p>A extração crua do webscraping gera a seguinte base suja com problemas de encoding.</p>
+<p>In the red rectangle highlighted in the image, there is a year selection box for this table, which contains data from 2006 to 2019. Therefore, the complete dataset has about 210 observations (14x15).</p>
+<p>This dataset can be considered <em>untidy</em> because we have several columns representing the same type of consumption information. So to transform the dataset into <em>tidy</em> format, these columns need to be turned into a single variable called “consumption_type”.</p>
+<div id="dirty-untidy-dataset" class="section level3">
+<h3>1.1 - Dirty Untidy Dataset</h3>
+<p>The raw webscraping extraction generates the following dirty dataset with encoding issues.</p>
 <p><img src="imgs/01.png" /></p>
 </div>
-<div id="base-limpa-tidy" class="section level3">
-<h3>1.2 - Base Limpa Tidy</h3>
-<p>Após o webscraping, limpeza e tratamento dos dados, obtemos a seguinte base final no formato <em>tidy</em> solicitado.</p>
+<div id="clean-tidy-dataset" class="section level3">
+<h3>1.2 - Clean Tidy Dataset</h3>
+<p>After webscraping, cleaning, and data treatment, we obtain the following final dataset in the requested <em>tidy</em> format.</p>
 <p><img src="imgs/02.png" /></p>
 </div>
 </div>
-<div id="executando-o-webscraping" class="section level2">
-<h2>2 - Executando o webscraping</h2>
-<div id="identificando-a-requisição-no-site" class="section level3">
-<h3>2.1 - Identificando a requisição no site</h3>
-<p>Quando abrimos a seção de rede da ferramenta de desenvolvedor do navegador e selecionamos um novo ano da tabela, é possível identificar a requisição POST que retorna o html da página que contém a tabela.</p>
+<div id="running-the-webscraping" class="section level2">
+<h2>2 - Running the Webscraping</h2>
+<div id="identifying-the-request-on-the-site" class="section level3">
+<h3>2.1 - Identifying the request on the site</h3>
+<p>When we open the network section of the browser's developer tools and select a new year in the table, we can identify the POST request that returns the HTML of the page containing the table.</p>
 <p><img src="imgs/03.png" /></p>
-<p>Ao investigar essa requisição é possível extrair a url solicitada e os campos do formulário necessários.</p>
+<p>By investigating this request, we can extract the requested URL and the necessary form fields.</p>
 <p><img src="imgs/04.png" /></p>
 </div>
-<div id="recriando-a-requisição-via-script-httr-rvest-stringr" class="section level3">
-<h3>2.2 - Recriando a requisição via script (httr, rvest, stringr)</h3>
-<p>Com as informações em mão, conseguimos reproduzir a mesma requisição via código da seguinte forma.</p>
+<div id="recreating-the-request-via-script-httr-rvest-stringr" class="section level3">
+<h3>2.2 - Recreating the request via script (httr, rvest, stringr)</h3>
+<p>With the information in hand, we can reproduce the same request via code as follows.</p>
 <pre class="r"><code>aaaa &lt;- 2019
 url &lt;- &quot;http://dadosenergeticos.energia.sp.gov.br/PortalCEv2/Municipios/Eletricidade/m_eletricidade.asp?ano={aaaa}&quot;
 req &lt;- httr::POST(url = glue::glue(url),
                   body = list(Ano2 = aaaa),
                   encode = &quot;form&quot;)</code></pre>
-<p>O resultado é uma lista com várias informações da requisição, em que o conteúdo principal está no formato binário. Então usamos a fução <code>rawToChar()</code> para transformar o binário em texto obtendo assim todo o html da página.</p>
+<p>The result is a list with several pieces of request information, where the main content is in binary format. So we use the <code>rawToChar()</code> function to convert the binary data to text, thus obtaining the full page HTML.</p>
 <pre class="r"><code>raw_html &lt;- rawToChar(req$content)</code></pre>
-<p>Dentro do html existe a tag <code>&lt;table&gt;</code> que contém todos os dados que necessitamos, mas precisamos selecionar somente o texto desta tag para conseguirmos avançar com a leitura da tabela. Para isso apliquei uma expressão regex que seleciona todo o texto entre as tags <code>&lt;table</code> e <code>&lt;/table&gt;</code> na função <code>gsub()</code>. Em seguida, adicionei a string o termo <code>&lt;table</code> que não foi capturado pela função anterior. Desse modo, conseguimos obter uma string html que é reconhece uma tabela com a função <code>html_table()</code></p>
+<p>Inside the HTML there is a <code>&lt;table&gt;</code> tag that contains all the data we need, but we need to select only the text of this tag to proceed with reading the table. For this, I applied a regex expression that selects all text between the <code>&lt;table</code> and <code>&lt;/table&gt;</code> tags in the <code>gsub()</code> function. Then, I prepended the string <code>&lt;table </code> which was not captured by the previous function. This way, we obtain an HTML string that is recognized as a table by the <code>html_table()</code> function.</p>
 <pre class="r"><code>text_inside_html_table &lt;-
   gsub(&#39;^.*&lt;table\\s*|\\s* &lt;\\/table&gt;*$&#39;, &#39;&#39;, raw_html) %&gt;%
   paste0(&quot;&lt;table &quot;, .)</code></pre>
-<p>Em seguida apliquei as funções <code>read_html()</code> e <code>html_table()</code> do pacote <code>rvest</code>, extrai a tabela com o <code>pluck()</code> e converti em um dataframe, resultando na tabela suja apresentada na introdução do problema.</p>
+<p>Then I applied the <code>read_html()</code> and <code>html_table()</code> functions from the <code>rvest</code> package, extracted the table with <code>pluck()</code>, and converted it to a dataframe, resulting in the dirty table presented in the problem introduction.</p>
 <pre class="r"><code>dirty_tibble &lt;- text_inside_html_table %&gt;%
   rvest::read_html() %&gt;%
   rvest::html_table() %&gt;%
@@ -365,9 +364,9 @@ glimpse(dirty_tibble)</code></pre>
 ## $ X9  &lt;chr&gt; &quot;CONSUMO EM MWh - PERÍODO:     2019&quot;, &quot;CONSUMO PRÓPRIO&quot;, &quot;28,905&quot;,~
 ## $ X10 &lt;chr&gt; &quot;CONSUMO EM MWh - PERÍODO:     2019&quot;, &quot;TOTAL MWh&quot;, &quot;27,511,918&quot;, &quot;~</code></pre>
 </div>
-<div id="solucionando-os-encodings-stringr" class="section level3">
-<h3>2.3 - Solucionando os encodings (stringr)</h3>
-<p>Observando o texto html da variável <code>raw_html</code>, percebi que já havia esses problemas de encoding. Usei a função <code>guess_encoding()</code> e descobri que o encoding era o clássico UTF-8. Testei diferentes funções de conversões de encoding que encontrei na internet, mas nenhuma funcionou. Então como eram poucos casos, resolvi fazer a substituição na mão dos casos e eu adicionei essa limpeza no código da seguinte forma.</p>
+<div id="solving-encoding-issues-stringr" class="section level3">
+<h3>2.3 - Solving encoding issues (stringr)</h3>
+<p>Looking at the HTML text of the <code>raw_html</code> variable, I noticed these encoding issues. I used the <code>guess_encoding()</code> function and found the encoding was the classic UTF-8. I tried different encoding conversion functions I found online, but none worked. Since there were only a few cases, I decided to do manual substitutions and added this cleaning to the code as follows.</p>
 <pre class="r"><code>raw_html &lt;- rawToChar(req$content) %&gt;% 
   str_replace_all(., &quot;Ã\u008d&quot;, &quot;Í&quot;) %&gt;%
   str_replace_all(., &quot;Ã‡Ãƒ&quot;, &quot;ÇÃ&quot;) %&gt;%
@@ -376,11 +375,11 @@ glimpse(dirty_tibble)</code></pre>
   str_replace_all(., &quot;Ã§Ã£&quot;, &quot;çã&quot;)</code></pre>
 </div>
 </div>
-<div id="limpando-os-dados-janitor-dplyr-tidyr-stringr" class="section level2">
-<h2>3 - Limpando os dados (janitor, dplyr, tidyr, stringr)</h2>
-<p>Até o momento temos a seguinte tabela suja e <em>untidy</em>.</p>
+<div id="cleaning-the-data-janitor-dplyr-tidyr-stringr" class="section level2">
+<h2>3 - Cleaning the Data (janitor, dplyr, tidyr, stringr)</h2>
+<p>So far we have the following dirty and <em>untidy</em> table.</p>
 <p><img src="imgs/05.png" /></p>
-<p>Prosseguindo, retirei a primeira linha que possui informações repetidas e desnecessárias, transformei a segunda linha em nome de coluna e apliquei uma limpeza dos nomes com a função <code>clean_names()</code> do pacote <code>janitor</code>.</p>
+<p>Proceeding, I removed the first row which contains repeated and unnecessary information, turned the second row into column names, and applied name cleaning with the <code>clean_names()</code> function from the <code>janitor</code> package.</p>
 <pre class="r"><code>consumo_2019 &lt;- scrapy_consumo_eletr_ano(2019)
 
 consumo_2019 %&gt;% 
@@ -401,7 +400,7 @@ consumo_2019 %&gt;%
 ## $ servicos_publicos  &lt;chr&gt; &quot;1,554,641&quot;, &quot;1,457&quot;, &quot;77,472&quot;, &quot;95,976&quot;, &quot;20,061&quot;,~
 ## $ consumo_proprio    &lt;chr&gt; &quot;28,905&quot;, &quot;0&quot;, &quot;1,195&quot;, &quot;9,724&quot;, &quot;963&quot;, &quot;1,097&quot;, &quot;5~
 ## $ total_mwh          &lt;chr&gt; &quot;27,511,918&quot;, &quot;3,732,654&quot;, &quot;3,364,850&quot;, &quot;3,315,985&quot;~</code></pre>
-<p>Como a variável <code>municipio</code> contém também informações do ranking e população, apliquei duas vezes a função <code>separate()</code> para transformar a variável em 3 colunas (ranking, municipio e populacao). Para isso, usei como separador as strings " - " e “População” conforme código abaixo.</p>
+<p>Since the <code>municipio</code> variable also contains ranking and population information, I applied the <code>separate()</code> function twice to transform the variable into 3 columns (ranking, municipio, and populacao). For this, I used the strings " - " and “População” as separators, as shown in the code below.</p>
 <pre class="r"><code>  ... %&gt;% 
   separate(col = &quot;municipios&quot;,
            sep = &quot;População&quot;,
@@ -409,7 +408,7 @@ consumo_2019 %&gt;%
   separate(col = &quot;municipio&quot;,
            sep = &quot; - &quot;,
            into = c(&quot;ranking&quot;, &quot;municipio&quot;)) %&gt;%</code></pre>
-<p>Após as separações, temos a seguinte base.</p>
+<p>After the separations, we have the following dataset.</p>
 <pre><code>## Rows: 15
 ## Columns: 12
 ## $ ranking            &lt;chr&gt; &quot;1&quot;, &quot;2&quot;, &quot;3&quot;, &quot;4&quot;, &quot;5&quot;, &quot;6&quot;, &quot;7&quot;, &quot;8&quot;, &quot;9&quot;, &quot;10&quot;, ~
@@ -424,7 +423,7 @@ consumo_2019 %&gt;%
 ## $ servicos_publicos  &lt;chr&gt; &quot;1,554,641&quot;, &quot;1,457&quot;, &quot;77,472&quot;, &quot;95,976&quot;, &quot;20,061&quot;,~
 ## $ consumo_proprio    &lt;chr&gt; &quot;28,905&quot;, &quot;0&quot;, &quot;1,195&quot;, &quot;9,724&quot;, &quot;963&quot;, &quot;1,097&quot;, &quot;5~
 ## $ total_mwh          &lt;chr&gt; &quot;27,511,918&quot;, &quot;3,732,654&quot;, &quot;3,364,850&quot;, &quot;3,315,985&quot;~</code></pre>
-<p>Em seguida, retirei as quebras de linhas e espaços vazios com a função <code>srt_squish()</code> do pacote <code>stringr</code> que remove todas essas sujeiras tanto no início quanto no fim do texto. Depois retirei as vírgulas nas variáveis de valor e, por fim, converti essas variáveis em tipos numéricos.</p>
+<p>Next, I removed line breaks and extra spaces with the <code>str_squish()</code> function from the <code>stringr</code> package, which removes all such dirt from both the beginning and end of the text. Then I removed commas from the value variables and finally converted these variables to numeric types.</p>
 <pre class="r"><code>.... %&gt;% 
   mutate(
   across(ranking:populacao,
@@ -433,9 +432,9 @@ consumo_2019 %&gt;%
          ~as.numeric(str_replace_all(., &quot;,&quot;, &quot;&quot;)))
   )</code></pre>
 </div>
-<div id="aplicando-as-funções-com-múltiplas-datas-em-um-pipeline-tidyr-purrr" class="section level2">
-<h2>4 - Aplicando as funções com múltiplas datas em um pipeline (tidyr + purrr)</h2>
-<p>Aspirando permitir a visualização dos passos do trabalho em tabelas list-columns, separei a extração e limpeza dos dados em duas funções chamadas:</p>
+<div id="applying-functions-with-multiple-dates-in-a-pipeline-tidyr-purrr" class="section level2">
+<h2>4 - Applying Functions with Multiple Dates in a Pipeline (tidyr + purrr)</h2>
+<p>Aiming to allow visualization of the work steps in list-column tables, I separated the data extraction and cleaning into two functions called:</p>
 <ul>
 <li>scrapy_consumo_eletr_ano()</li>
 <li>clean_table()</li>
@@ -493,7 +492,7 @@ clean_table &lt;- function(tbl){
              ~as.numeric(str_replace_all(., &quot;,&quot;, &quot;&quot;)))
       )
 }</code></pre>
-<p>Desse modo, foi possível executar as iterações com a função <code>map()</code> do <code>purrr</code> e salvar todos os resultados e passos intermediários em uma única tabela agregadora chamada <code>all_tbl</code>.</p>
+<p>This way, it was possible to run the iterations with the <code>map()</code> function from <code>purrr</code> and save all results and intermediate steps in a single aggregating table called <code>all_tbl</code>.</p>
 <pre class="r"><code>all_tbl &lt;-
   list(&quot;anos&quot; = c(2006:2019)) %&gt;%
   as_tibble() %&gt;%
@@ -510,15 +509,15 @@ clean_table &lt;- function(tbl){
                                     )
     )</code></pre>
 <blockquote>
-<p>Caso não possua familiaridade com a estrutura de list-columns do tidyr, sugiro que confiram este capítulo do livro da curso-R neste <a href="https://livro.curso-r.com/7-3-tidyr.html#list-columns">link</a>.</p>
+<p>If you are not familiar with tidyr's list-column structure, I suggest checking out this chapter from the Curso-R book at this <a href="https://livro.curso-r.com/7-3-tidyr.html#list-columns">link</a>.</p>
 </blockquote>
-<p>Eu poderia ter aplicado a função <code>pivot_longer()</code> na função de limpeza retornando a base já no formato <em>tidy</em>, porém como eu quero demonstrar as diferentes fases do tratamento, usando o <code>purrr</code>, eu preferi recriar uma função anônima dentro do map. Assim o leitor vivência diferentes abordagens da ferramenta.</p>
+<p>I could have applied the <code>pivot_longer()</code> function in the cleaning function, returning the dataset already in <em>tidy</em> format. However, since I want to demonstrate the different phases of treatment using <code>purrr</code>, I preferred to recreate an anonymous function inside the map. This way the reader experiences different approaches to the tool.</p>
 </div>
-<div id="conferindo-os-resultados" class="section level2">
-<h2>5.0 - Conferindo os resultados</h2>
-<p>O objeto <code>all_tbl</code> possui a seguinte estrutura com as tabelas no formato column-list.</p>
+<div id="checking-the-results" class="section level2">
+<h2>5.0 - Checking the Results</h2>
+<p>The <code>all_tbl</code> object has the following structure with tables in column-list format.</p>
 <p><img src="imgs/all_tbl.png" /></p>
-<p>para extrair cada uma das tabelas intermediárias e de resultado utilizei a função <code>unnest()</code> da seguinte forma.</p>
+<p>To extract each of the intermediate and result tables, I used the <code>unnest()</code> function as follows.</p>
 <pre class="r"><code># dados brutos
 raw_tbl &lt;-
   all_tbl %&gt;%
@@ -536,11 +535,11 @@ clean_and_tidy_tbl &lt;-
   all_tbl %&gt;%
   select(anos, clean_and_tidy_tbl) %&gt;%
   unnest(clean_and_tidy_tbl)</code></pre>
-<p>Dessa forma, conseguimos conferir as 3 fases do trabalho, com os dados brutos, os dados limpos mas untidy e os dados limpos e tidy.</p>
+<p>This way, we can check the 3 phases of the work: raw data, clean but untidy data, and clean and tidy data.</p>
 <p><img src="imgs/raw_tbl.png" /></p>
 <p><img src="imgs/clean_not_tidy.png" /></p>
 <p><img src="imgs/clean_tidy.png" /></p>
-<p>Por fim, salvei os resultados em <code>.rds</code>, conforme solicitado pela atividade.</p>
+<p>Finally, I saved the results in <code>.rds</code> format, as requested by the activity.</p>
 <pre class="r"><code>write_rds(&quot;clean_and_tidy_tbl&quot;, clean_and_tidy_tbl)</code></pre>
 </div>
 
@@ -554,11 +553,7 @@ clean_and_tidy_tbl &lt;-
   </li>
   
   <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/faxina/" class="tag-link">faxina</a>
-  </li>
-  
-  <li>
-    <a href="https://augustocl.github.io/AugustoLeal/tags/limpeza/" class="tag-link">limpeza</a>
+    <a href="https://augustocl.github.io/AugustoLeal/tags/cleaning/" class="tag-link">cleaning</a>
   </li>
   
   <li>
@@ -574,31 +569,31 @@ clean_and_tidy_tbl &lt;-
      href="#"
      title="Share on Twitter"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/"
-     data-text="Faxina de Dados &#43; Webscraping [R]"><i class="fab fa-twitter"></i></a>
+     data-text="Data Cleaning &#43; Webscraping [R]"><i class="fab fa-twitter"></i></a>
 
   <a class="linkedin-share-button"
      href="#"
      title="Share on LinkedIn"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/"
-     data-text="Faxina de Dados &#43; Webscraping [R]"><i class="fab fa-linkedin-in"></i></a>
+     data-text="Data Cleaning &#43; Webscraping [R]"><i class="fab fa-linkedin-in"></i></a>
 
   <a class="facebook-share-button"
      href="#"
      title="Share on Facebook"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/"
-     data-text="Faxina de Dados &#43; Webscraping [R]"><i class="fab fa-facebook"></i></a>
+     data-text="Data Cleaning &#43; Webscraping [R]"><i class="fab fa-facebook"></i></a>
 
   <a class="telegram-share-button"
      href="#"
      title="Share on Telegram"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/"
-     data-text="Faxina de Dados &#43; Webscraping [R]"><i class="fab fa-telegram"></i></a>
+     data-text="Data Cleaning &#43; Webscraping [R]"><i class="fab fa-telegram"></i></a>
 
   <a class="pinterest-share-button"
      href="#"
      title="Share on Pinterest"
      data-url="https://augustocl.github.io/AugustoLeal/post/2021-05-29-projeto-de-faxina-de-dados-webscraping-rmd/"
-     data-text="Faxina de Dados &#43; Webscraping [R]"><i class="fab fa-pinterest"></i></a>
+     data-text="Data Cleaning &#43; Webscraping [R]"><i class="fab fa-pinterest"></i></a>
 </div>
 
 

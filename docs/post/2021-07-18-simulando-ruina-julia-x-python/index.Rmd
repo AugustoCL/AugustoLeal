@@ -22,7 +22,11 @@ julia <- julia_setup()
 
 # python engine
 library(reticulate)
-use_python("C:/Users/augus/AppData/Local/Programs/Python/Python38/python.exe")
+# use_python('C:\\Users\\Augusto\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe')
+```
+
+```{julia, include=FALSE}
+import Pkg; Pkg.add("PrettyTables")
 ```
 
 
